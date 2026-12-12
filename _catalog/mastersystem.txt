@@ -41,6 +41,7 @@ Aztec Adventure - The Golden Road to Paradise (World).png
 Back to the Future Part II (Europe).png
 Back to the Future Part III (Europe).png
 Baku Baku Animal (Brazil).png
+Baku Baku.gif
 Bank Panic (Europe).png
 Basket Ball Nightmare (Europe).png
 Basketball Nightmare (Europe).png
@@ -50,6 +51,7 @@ Battle OutRun (Europe).png
 Battlemaniacs (Brazil).png
 Black Belt (USA, Europe).png
 Blade Eagle (World).png
+Blade Eagle 3-D.png
 Bomber Raid (World).png
 Bonanza Bros. (Europe).png
 Bonkers Wax Up! (Brazil).png
@@ -104,6 +106,7 @@ Earthworm Jim (Brazil).png
 Ecco - The Tides of Time (Brazil).png
 Ecco the Dolphin (Europe).png
 Enduro Racer (USA, Europe).png
+F-16 Fighter.gif
 F-16 Fighting Falcon (USA).png
 F1 (Europe).png
 FIFA International Soccer (Brazil).png
@@ -124,6 +127,7 @@ GP Rider (Europe).png
 Gain Ground (Europe).png
 Galactic Protector (Japan).png
 Galaxy Force (USA).png
+Game Box Serie Esportes Radicais.png
 Gangster Town (USA, Europe).png
 Gauntlet (Europe).png
 George Foreman's KO Boxing (Europe).png
@@ -132,6 +136,7 @@ Ghost House (USA, Europe).png
 Ghostbusters (USA, Europe).png
 Ghouls'n Ghosts (USA, Europe).png
 Global Defense (USA, Europe).png
+Global Gladiators.gif
 Golden Axe (USA, Europe).png
 Golden Axe Warrior (USA, Europe).png
 Golfamania (Europe).png
@@ -180,6 +185,7 @@ Lemmings 2 - The Tribes (World) (Proto).png
 Line of Fire (Europe).png
 Lion King, The (Europe).png
 Lord of the Sword (USA, Europe).png
+Loretta no Shouzou.gif
 Lucky Dime Caper Starring Donald Duck, The (Europe).png
 Mahjong Sengoku Jidai (Japan).png
 Marble Madness (Europe).png
@@ -300,6 +306,7 @@ SpellCaster (USA, Europe).png
 Spider-Man - Return of the Sinister Six (Europe).png
 Spider-Man vs. The Kingpin (USA, Europe).png
 Sports Pad Football (USA).png
+Sports Pad Soccer.gif
 Spy vs. Spy (USA, Europe).png
 Star Wars (Europe).png
 Street Fighter II (Brazil).png
@@ -327,6 +334,7 @@ Taz-Mania (Europe).png
 Tecmo World Cup '93 (Europe).png
 Teddy Boy (USA, Europe).png
 Tennis Ace (Europe).png
+Tensai Bakabon.png
 Terminator 2 - Judgment Day (Europe).png
 Terminator, The (Europe).png
 Thunder Blade (USA, Europe).png

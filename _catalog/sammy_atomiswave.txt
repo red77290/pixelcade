@@ -1,4 +1,8 @@
 anmlbskt.png
+anmlbskta.png
+basschal.png
+basschalo.png
+blokpong.png
 claychal.png
 demofist.png
 dirtypig.png
@@ -12,10 +16,15 @@ kov7sprt.png
 maxspeed.png
 mslug6.png
 ngbc.png
+ngbcj.png
 rangrmsn.png
 rumblef.png
 rumblef2.png
+rumblefp.png
+rumblf2p.gif
 salmankt.png
 samsptk.png
 sprtshot.png
 sushibar.png
+vfurlong.gif
+waidrive.gif
