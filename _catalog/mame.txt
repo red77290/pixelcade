@@ -3253,6 +3253,7 @@ barricad2play.png
 barrier.png
 baryon.png
 basebal2.png
+bassdx.gif
 batcir.png
 batcir2play.png
 batcira.png
@@ -4565,6 +4566,7 @@ dinorexu.png
 dinou.png
 dirtdash.png
 dirtdvls.png
+dirtdvlsu.gif
 dirtfoxj.png
 disco.png
 discoboy.png
@@ -4779,6 +4781,7 @@ eaglshot.png
 earthjkr.png
 ebases.png
 eca.png
+ecau.png
 ecofghtr.png
 ecofghtra.png
 ecofghtrd.png
@@ -5232,6 +5235,8 @@ futari15.png
 futaribl.png
 futspy.png
 futurepinball.png
+fvipers2.gif
+fvipers2o.gif
 g13knd.png
 ga2.png
 ga22play.png
@@ -5427,6 +5432,7 @@ geniep.png
 genix.png
 genpeitd.png
 gensitou.png
+getbass.png
 getstar.png
 gforce2.png
 gforce2j.png
@@ -5795,6 +5801,7 @@ hardyard.png
 hardyard10.png
 hardyard2play.png
 harley.png
+harleya.png
 hasamu.png
 hatris.png
 hatrisj.png
@@ -6596,6 +6603,7 @@ lorem-ipsum.png
 losttomb.png
 losttombh.png
 lostwsga.png
+lostwsgp.gif
 lotlot.png
 loverboy.png
 lpadv.png
@@ -6671,6 +6679,7 @@ magmax.png
 magnavox_odyssey_2 2.png
 magspot.png
 magspot2.png
+magtruck.png
 magworm.png
 mahoudai.png
 mahretsu.png
@@ -7543,6 +7552,7 @@ nycaptor.png
 nyny.png
 nynyg.png
 oceanhun.png
+oceanhuna.png
 odyssey.png
 offensiv.png
 offroad.png
@@ -8974,8 +8984,10 @@ scross.png
 scrossu.png
 scruiser.png
 scud.png
+scudau.png
 scudhamm.png
 scudp.png
+scudplus.png
 scummvm 2.png
 sdfight.png
 sdgndmps.png
@@ -9500,6 +9512,7 @@ sitv.png
 sjryuko.png
 sjryuko1.png
 skater.png
+skichamp.png
 skilldrp.png
 skimaxx.png
 skullfng.png
@@ -9759,6 +9772,8 @@ spiders3.png
 spidman.png
 spidman2play.png
 spidmanu.png
+spikeofe.png
+spikeout.png
 spiker.png
 spiker2.png
 spiker3.png
@@ -10870,6 +10885,9 @@ venture5a.png
 venture5b.png
 vf.png
 vf2.png
+vf3.gif
+vf3c.png
+vf3tb.png
 vfive.png
 vfkids.png
 vformula.png
@@ -10948,12 +10966,20 @@ volfied.png
 volfiedj.png
 volfiedjo.png
 volfiedu.png
+von2.gif
+von254g.gif
 vortex.png
 vr.png
 vroulet.png
 vs10yard.png
 vs10yardj.png
 vs10yardu.png
+vs2.gif
+vs215.gif
+vs298.png
+vs29815.gif
+vs299.gif
+vs2v991.png
 vsav.png
 vsav2.png
 vsava.png
