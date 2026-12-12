@@ -2,6 +2,7 @@
 Galactic Pinball (Japan, USA).png
 Golf (USA).png
 Innsmouth no Yakata (Japan).png
+Insmouse No Yakata.png
 Jack Bros. (USA).png
 Mario Clash (Japan, USA).png
 Mario's Tennis (Japan, USA).png
@@ -10,11 +11,13 @@ Panic Bomber (USA).png
 Red Alarm (USA).png
 SD Gundam - Dimension War (Japan).png
 Space Invaders - Virtual Collection (Japan).png
+Space Squash.gif
 Teleroboxer (Japan, USA).png
 V-Tetris (Japan).png
 Vertical Force (USA).png
 Virtual Bowling (Japan).png
 Virtual Boy Wario Land (Japan, USA).png
+Virtual Fishing.png
 Virtual Lab (Japan).png
 Virtual League Baseball (USA).png
 Waterworld (USA).png

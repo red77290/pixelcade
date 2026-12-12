@@ -31,9 +31,11 @@ Alpha Beam with Ernie (USA).png
 Amidar (USA).png
 Aquaventure (USA) (Proto).png
 Arcade Asteroids (USA) (Hack).png
+Arcade Golf.gif
 Arcade Pong (USA).png
 Armor Ambush (USA).png
 Artillery Duel (USA).png
+Assault.png
 Asterix (USA).png
 Asteroid Fire (Europe).png
 Asteroids (USA).png
@@ -72,6 +74,7 @@ Berzerk (USA).png
 Berzerk-(USA).png
 Big Bird's Egg Catch (USA).png
 Bionic Breakthrough (USA) (Proto).png
+Birthday Mania.gif
 Blackjack (USA).png
 Blinky Goes Up (USA) (Unl).png
 Bloody Human Freeway (USA) (Proto).png
@@ -168,6 +171,7 @@ Demons to Diamonds (USA).png
 Desert Falcon (USA).png
 Dice Puzzle (Europe).png
 Dig Dug (USA).png
+Dishaster.png
 Dodge 'Em (USA).png
 Dolphin (USA).png
 Donald Duck's Speedboat (USA) (Proto).png
@@ -265,6 +269,7 @@ Gorf-Arcade_demo_NTSC.png
 Gorf-Arcade_full_NTSC.png
 Grand Prix (USA).png
 Gravitar (USA).png
+Great Escape.png
 Gremlins (USA).png
 Grover's Music Maker (USA) (Proto).png
 Guardian (USA).png
@@ -282,6 +287,7 @@ Human Cannonball (USA).png
 Hunchy II (USA) (Unl).png
 Hunt & Score (USA).png
 I Project (Europe) (Unl).png
+I Want My Mommy.gif
 INV (USA) (Unl).png
 INV+ (USA) (Unl).png
 IQ 180 (Europe).png
@@ -486,6 +492,7 @@ RealSports Tennis (USA).png
 RealSports Volleyball (USA).png
 RealSports-Football-(Football-II)-(1982)-(Atari,-Alan-J.-Murphy,-Robert-Zdybel)-(CX2668)-~.png
 RealSports-Soccer---Football---RealSports-Soccer-(1983)-(Atari,-Jerome-Domurat,-Michael-Sierchio)-(CX2667)-~.png
+Red Sea Crossing.gif
 Reindeer Rescue (USA) (Unl).png
 Rescue Bira Bira (USA) (Unl).png
 Rescue Terra I (USA).png
@@ -516,6 +523,7 @@ Save the Whales (USA) (Proto).png
 Scramble_demo_v2_NTSC.png
 Scramble_full_v2_NTSC.png
 Sea Battle (USA) (Proto).png
+Sea Hunt.png
 Sea Monster (Europe).png
 Seahawk (Europe).png
 Seaquest (USA).png
@@ -523,6 +531,7 @@ Seaweed Assault (USA) (Unl).png
 Seawolf (USA) (Unl).png
 Secret Agent (USA) (Proto).png
 Secret Quest (USA).png
+See Saw.png
 Sentinel (USA).png
 Shootin' Gallery (USA).png
 Shooting Arcade (USA) (Proto).png
@@ -571,7 +580,9 @@ Space War (USA).png
 Spacechase (USA).png
 Spacemaster X-7 (USA).png
 Spectracube Invasion (Europe).png
+Speedway II.png
 Spider Fighter (USA).png
+Spider Maze.png
 Spider-Man (USA).png
 Spike's Peak (USA).png
 Spinning Fireball (USA) (Proto).png
@@ -609,6 +620,7 @@ Strawberry Shortcake - Musical Match-Ups (USA).png
 Street Racer (USA).png
 Stronghold (USA).png
 Stunt Cycle (USA) (Proto).png
+Stunt Man.png
 Sub-Scan (USA).png
 Submarine Commander (USA).png
 Subterranea (USA).png
@@ -629,6 +641,7 @@ Surfer's Paradise - But Danger Below! (Europe).png
 Surround (USA).png
 Survival Island (USA).png
 Survival Run (USA).png
+Sweat! The Decathlon Game.gif
 Sword of Saros (USA).png
 SwordQuest - EarthWorld (USA).png
 SwordQuest - FireWorld (USA).png
@@ -638,6 +651,7 @@ Sync (USA) (Unl).png
 Synthcart (USA) (Unl).png
 TRON - Deadly Discs (USA).png
 Tac-Scan (USA).png
+Tanks But no Tanks.gif
 Tapeworm (USA).png
 Tapper (USA).png
 Targ (USA) (Proto).png
@@ -697,6 +711,7 @@ Wabbit (USA).png
 Walker (Europe).png
 Wall Ball (USA).png
 Wall Break (Europe).png
+Wall-Defender.gif
 Warlords (USA).png
 Warplock (USA).png
 Warring Worms (USA) (Unl).png
@@ -722,6 +737,7 @@ Yars' Revenge (USA).png
 Yars'-Revenge-(Time-Freeze)-(1982)-(Atari,-Howard-Scott-Warshaw---Sears)-(CX2655---49-75167)-~.png
 Yars'-Revenge-(USA).png
 Z-Blocks (USA) (Unl).png
+Z-Tack.png
 Zaxxon (USA).png
 Zaxxon-(1982)-(Coleco)-(2454)-~.png
 Zoo Fun (Europe).png

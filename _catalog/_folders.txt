@@ -1,4 +1,5 @@
 3do
+64dd
 aae
 achievements
 american_laser_games
@@ -86,6 +87,7 @@ pinball_fx2
 pinball_fx3
 pinball_m
 pinup_popper_default
+pokemonmini
 popcap
 ports
 power

@@ -1,4 +1,9 @@
+3D Crazy Coaster.png
+3D Mine Storm.png
+3D Narrow Escape.png
+AnimAction_ Advanced Animation.png
 Armor..Attack (World).png
+Art Master.png
 Bedlam (USA, Europe).png
 Berzerk (World).png
 Blitz! - Action Football (USA, Europe).png
@@ -7,8 +12,10 @@ Cosmic Chasm (World).png
 Fortress of Narzod (USA, Europe).png
 Heads-Up - Action Soccer (USA).png
 HyperChase - Auto Race (World).png
+Melody Master_ Music Composition and Entertainment.png
 Mine Storm (World).png
 Mine Storm II (USA) (Rev 2).png
+Mr. Boston Clean Sweep.png
 Polar Rescue (USA).png
 Pole Position (USA).png
 Rip Off (World).png

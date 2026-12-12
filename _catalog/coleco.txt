@@ -31,6 +31,7 @@ Defender (USA).png
 Destructor (USA, Europe).png
 Donkey Kong (USA, Europe).png
 Donkey Kong Jr (USA, Europe).png
+Donkey Kong Junior.png
 Dr. Seuss's Fix-Up The Mix-Up Puzzler (USA, Europe).png
 DragonFire (USA).png
 Dukes of Hazzard, The (USA, Europe).png
@@ -44,6 +45,7 @@ Frantic Freddy (USA).png
 Frenzy! (USA, Europe).png
 Frogger (USA).png
 Frogger II - ThreeDeep! (USA).png
+Frogger II _ Threeedeep!.png
 From Out Of The Jungle - Tarzan (USA).png
 Frontline (USA, Europe).png
 Galaxian (USA).png
@@ -52,14 +54,17 @@ Gorf (USA, Europe).png
 Gust Buster (USA).png
 Gyruss (USA).png
 H.E.R.O (USA).png
+H.E.R.O. - Helicopter Emergency Rescue Operation.gif
 Heist, The (USA).png
 Illusions (USA, Europe).png
 Its Only Rock 'N' Roll (USA).png
 James Bond (USA).png
+James Bond 007.gif
 Juke Box (USA).png
 Jumpman Junior (USA).png
 Jungle Hunt (USA).png
 Kaboom.png
+Ken Uston Blackjack-Poker.png
 Ken Uston's Blackjack-Poker (USA, Europe).png
 Keystone Kapers (USA).png
 Lady Bug (USA, Europe).png
@@ -90,6 +95,7 @@ Pitstop (USA).png
 Popeye (USA).png
 Q-bert (USA).png
 Q-bert II (USA).png
+Q_bert's Qubes.png
 Quest for Quintana Roo (USA).png
 River Raid (USA).png
 Robin Hood (USA).png
@@ -106,11 +112,13 @@ Slither (USA).png
 Slurpy (USA).png
 Smurf Paint 'n Play Workshop (USA, Europe).png
 Smurf Rescue (USA, Europe).png
+Smurf Rescue in Gargamel's Castle.png
 Space Fury (USA, Europe).png
 Space Panic (USA, Europe).png
 Spectron (USA).png
 Spy Hunter (USA, Europe).png
 Squish 'Em Sam! (USA).png
+Squish'em Featuring Sam.png
 Star Trek (USA, Europe).png
 Star Wars (USA).png
 Strike It! (USA).png
@@ -122,6 +130,7 @@ Super Cobra (USA).png
 Super Cross Force (USA).png
 Tank Wars (USA).png
 Tapper (USA, Europe).png
+Tarzan.png
 Telly Turtle (USA, Europe).png
 Threshold (USA).png
 Time Pilot (USA, Europe).png

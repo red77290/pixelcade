@@ -1,3 +1,4 @@
+007 James Bond.png
 Bank Panic (Japan).png
 Black Onyx, The (Japan).png
 Bomb Jack (Japan).png
@@ -5,6 +6,7 @@ Borderline (Japan, Europe).png
 C_So! (Japan).png
 Castle, The (Japan).png
 Chack'n Pop (Japan).png
+Challenge Derby.png
 Champion Baseball (Japan).png
 Champion Billiards (Japan).png
 Champion Boxing (Japan).png
@@ -40,6 +42,7 @@ Mahjong (Japan).png
 Monaco GP (Japan).png
 N-Sub (Europe).png
 Ninja Princess (Japan).png
+Okamoto Ayako no Match Play Golf.png
 Orguss (Japan, Europe).png
 Othello (Japan).png
 Pacar (Japan, Europe).png
@@ -52,12 +55,15 @@ Q-bert (Japan).png
 Rock n' Bolt (Japan).png
 Safari Hunting (Japan).png
 Safari Race (Japan).png
+San-nin Mahjong.png
 Sega Flipper (Japan, Europe).png
 Sega-Galaga (Japan).png
 Serizawa Hachidan no Tsumeshogi (Japan).png
+Serizawa Hachidan no Tsumeshougi.png
 Shinnyushain Tooru Kun (Japan).png
 Sindbad Mystery (Japan, Europe).png
 Soukoban (Japan).png
+Space Armor.png
 Space Invaders (Japan).png
 Space Mountain (Japan).png
 Space Slalom (Japan).png
