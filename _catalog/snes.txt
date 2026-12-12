@@ -1631,6 +1631,7 @@ SimAnt.png
 SimCity (USA).png
 SimCity 2000 (USA).png
 SimCity 2000.png
+SimCity Jr.gif
 SimCity.png
 SimEarth - The Living Planet (USA).png
 SimEarth - The Living Planet.png
@@ -1655,12 +1656,17 @@ Snow White in Happily Ever After (USA).png
 Snow White in Happily Ever After.png
 Soldiers of Fortune (USA).png
 Soldiers of Fortune.png
+Solid Runner.png
+Song Master.png
 Sonic Blast Man (USA).png
 Sonic Blast Man II (USA).png
 Sonic Blast Man II.png
 Sonic Blast Man.png
+Sotsugyou Bangai Hen _ Nee Mahjong Shiyo!.png
+Soul & Sword.gif
 Soul Blazer (USA).png
 Soul Blazer.png
+Sound Novel Tsukuru.png
 Space Ace (USA).png
 Space Ace.png
 Space Football - One on One (USA).png
@@ -1705,6 +1711,8 @@ Sporting News Power Baseball, The (USA).png
 Sporting News Power Baseball, The.png
 Sports Illustrated Championship Football & Baseball (USA).png
 Sports Illustrated Championship Football & Baseball.png
+Sprinter Monogatari _ Mezase!! Ikkakusenkin.png
+Stable Star _ Kyuusha Monogatari.png
 Star Fox (Japan) (Rev 1).gif
 Star Fox (Japan).gif
 Star Fox (Rev 2).gif
@@ -1748,6 +1756,7 @@ Star Trek - The Next Generation - Future's Past (USA).png
 Star Trek - The Next Generation - Future's Past.png
 Stargate (USA).png
 Stargate.png
+Stealth.png
 Steel Talons (USA).png
 Steel Talons.png
 Sterling Sharpe - End 2 End (USA).png
@@ -1766,10 +1775,14 @@ Street Hockey '95 (USA).png
 Street Hockey '95.png
 Street Racer (USA).png
 Street Racer.png
+Street Sports _ Jammit.gif
+Street Sports _ Street Hockey '95.gif
 Strike Gunner S.T.G (USA).png
 Strike Gunner S.T.G.png
 Stunt Race FX (USA).png
 Stunt Race FX.png
+Sugoro Quest++ _ Dicenics.gif
+Sugoroku Ginga Senki.png
 Sunset Riders (Europe).gif
 Sunset Riders (USA).gif
 Sunset Riders (USA).png
@@ -1784,9 +1797,12 @@ Super Alfred Chicken (USA).png
 Super Alfred Chicken.png
 Super Aquatic Games Starring the Aquabats, The (USA).png
 Super Aquatic Games Starring the Aquabats, The.png
+Super Baken Ou '95.png
+Super Baseball 2020.png
 Super Baseball Simulator 1.000 (USA).png
 Super Baseball Simulator 1.000.png
 Super Bases Loaded (USA).png
+Super Bases Loaded 2.gif
 Super Bases Loaded 3 - License to Steal (USA).png
 Super Bases Loaded 3 - License to Steal.png
 Super Bases Loaded II (USA).png
@@ -1800,7 +1816,9 @@ Super Battletank - War in the Gulf (USA).png
 Super Battletank - War in the Gulf.png
 Super Battletank 2 (USA).png
 Super Battletank 2.png
+Super Birdie Rush.png
 Super Black Bass (USA).png
+Super Black Bass 3.png
 Super Black Bass.png
 Super Bomberman (USA).png
 Super Bomberman 2 (USA).png
@@ -1816,10 +1834,14 @@ Super Buster Bros. (USA).png
 Super Buster Bros..png
 Super Caesars Palace (USA).png
 Super Caesars Palace.png
+Super Casino 2.png
+Super Castles.png
 Super Castlevania IV (USA).png
 Super Castlevania IV.png
 Super Chase H.Q. (USA).png
 Super Chase H.Q..png
+Super Chinese World 2 _ Uchuuichi Butou Taikai.png
+Super Chinese World 3 _ Chou Jigen Daisakusen.png
 Super Conflict - The Mideast (USA).png
 Super Conflict - The Mideast.png
 Super Copa (Brazil).png
@@ -1833,6 +1855,11 @@ Super Double Dragon 2.gif
 Super Double Dragon 3.gif
 Super Double Dragon.gif
 Super Double Dragon.png
+Super Double Yakuman II.gif
+Super Double Yakuman.gif
+Super Famicom Wars.gif
+Super Family Circuit.png
+Super Genjin 2.gif
 Super Ghouls 'N Ghosts (Europe).gif
 Super Ghouls 'N Ghosts (USA).gif
 Super Ghouls 'N Ghosts 2.gif
@@ -1844,14 +1871,33 @@ Super Goal! 2 (USA).png
 Super Goal! 2.png
 Super Godzilla (USA).png
 Super Godzilla.png
+Super Gomoku Shougi _ Jouseki Kenkyuu Hen.png
+Super Hanafuda 2.gif
+Super Hanafuda.gif
 Super High Impact (USA).png
 Super High Impact.png
+Super Honmei _ GI Seiha.gif
 Super Ice Hockey (Europe).png
 Super Ice Hockey.png
+Super Igo _ Go Ou.gif
 Super International Cricket (Europe).png
 Super International Cricket.png
 Super James Pond (USA).png
 Super James Pond.png
+Super Jangou.gif
+Super Jinsei Game 2.png
+Super Jinsei Game 3.gif
+Super Jinsei Game.gif
+Super Keiba 2.png
+Super Keiba.png
+Super Keirin.gif
+Super Kyousouba _ Kaze no Sylphid.png
+Super Kyoutei 2.png
+Super Kyoutei.png
+Super Mahjong 2 _ Honkaku 4-nin Uchi!.gif
+Super Mahjong 3 _ Karakuchi.gif
+Super Mahjong Taikai.gif
+Super Mahjong.gif
 Super Mario All Stars.png
 Super Mario All-Stars (Europe).gif
 Super Mario All-Stars (USA).gif
@@ -1897,8 +1943,15 @@ Super Mario World.gif
 Super Mario World.png
 Super Metroid (Japan, USA).png
 Super Metroid.png
+Super Momotarou Dentetsu DX.gif
+Super Momotarou Dentetsu II.gif
+Super Momotarou Dentetsu III.png
 Super Morph (Europe).png
 Super Morph.png
+Super Nichibutsu Mahjong 2 _ Zenkoku Seiha Hen.gif
+Super Nichibutsu Mahjong 3 _ Yoshimoto Gekijou Hen.gif
+Super Nichibutsu Mahjong 4 _ Kisokenkyuu Hen.gif
+Super Nichibutsu Mahjong.png
 Super Ninja Boy (USA).png
 Super Ninja Boy.png
 Super Noah's Ark 3D (USA) (Unl).png
@@ -1909,6 +1962,9 @@ Super Off Road (USA).png
 Super Off Road - The Baja (USA).png
 Super Off Road - The Baja.png
 Super Off Road.png
+Super Okumanchouja Game.gif
+Super Pachi-Slot Mahjong.gif
+Super Pachinko Taisen.png
 Super Pinball - Behind the Mask (USA).png
 Super Pinball - Behind the Mask.png
 Super Play Action Football (USA).png
@@ -1929,10 +1985,15 @@ Super R-Type.gif
 Super R-Type.png
 Super R.B.I. Baseball (USA).png
 Super R.B.I. Baseball.png
+Super Robot Taisen Gaiden _ Masou Kishin, The Lord of Elemental.png
+Super Sangokushi.png
 Super Scope 6 (USA).png
 Super Scope 6.png
 Super Shadow of the Beast (Proto).png
 Super Shadow of the Beast (USA) (Proto).png
+Super Shogi 2.gif
+Super Shogi 3 _ Kitaihei.gif
+Super Shougi.gif
 Super Slam Dunk (USA).png
 Super Slam Dunk.png
 Super Slap Shot (USA).png
@@ -1963,16 +2024,25 @@ Super Tennis (USA).png
 Super Tennis.png
 Super Troll Islands (USA).png
 Super Troll Islands.png
+Super Tsumeshougi 1000.gif
 Super Turrican (USA).png
 Super Turrican 2 (USA).png
 Super Turrican 2.png
+Super Turrican Collection.png
 Super Turrican.png
 Super Valis IV (USA).png
 Super Valis IV.png
+Super Wagyan Land 2.png
 Super Widget (USA).png
 Super Widget.png
+Super Wrestle Angels.png
+Super Yakyuudou.png
+Super Zugan 2 _ Tsukanpo Fighter.gif
+Super Zugan _ Hakotenjou kara no Shoutaijou.png
+Super!! Pachinko.png
 Suzuka 8 Hours (USA).png
 Suzuka 8 Hours.png
+Sword World SFC 2 _ Inishie no Kyojin Densetsu.png
 Syndicate (USA).png
 Syndicate.png
 Syvalion (Europe).png
@@ -1983,6 +2053,13 @@ TKO Super Championship Boxing (USA).png
 TKO Super Championship Boxing.png
 TNN Bass Tournament of Champions (USA).png
 TNN Bass Tournament of Champions.png
+Table Game Daishuugou!!.gif
+Tadaima Yuusha Boshuuchuu Okawari.gif
+Taikou Risshiden.gif
+Take Yutaka GI Memory.png
+Takemiya Masaki Kudan no Igo Taishou.gif
+Tamagotch Town.gif
+Tarot Mystery.png
 Taz-Mania (USA).png
 Taz-Mania.png
 Tecmo Secret of the Stars (USA).png
@@ -2015,6 +2092,10 @@ Teenage Mutant Ninja Turtles IV - Turtles in Time (USA).gif
 Teenage Mutant Ninja Turtles IV - Turtles in Time (USA).png
 Teenage Mutant Ninja Turtles IV - Turtles in Time.gif
 Teenage Mutant Ninja Turtles IV - Turtles in Time.png
+Tekichuu Keiba Juku.png
+Tenchi o Kurau _ Sangokushi Gunyuuden.png
+Tengai Makyou Zero.gif
+Tenshi no Uta _ Shiroki Tsubasa no Inori.gif
 Terminator 2 - Judgment Day (USA).png
 Terminator 2 - Judgment Day.png
 Terminator, The (USA).png
@@ -2027,10 +2108,22 @@ Tetris 2 (USA).png
 Tetris 2.png
 Tetris Attack (USA).png
 Tetris Attack.png
+The Atlas _ Renaissance Voyager.png
+The Blue Crystalrod.png
+The Heian Fuuunden.png
+The Last Battle.png
+The Mahjong Touhaiden.png
+The Monopoly Game 2.png
+The Ren & Stimpy Show _ Buckeroo$!.png
+The Shinri Game 2 _ Magical Trip.gif
+The Shinri Game 3.png
+The Shinri Game _ Akuma no Kokoroji.gif
+The Sporting News Baseball.png
 Theme Park (Europe).png
 Theme Park.png
 Thomas the Tank Engine and Friends (USA).png
 Thomas the Tank Engine and Friends.png
+Thoroughbred Breeder III.png
 Thunder Spirits (USA).png
 Thunder Spirits.png
 Tick, The (USA).png
@@ -2055,6 +2148,8 @@ Tiny Toon Adventures - Buster Busts Loose! (USA).png
 Tiny Toon Adventures - Buster Busts Loose!.png
 Tiny Toon Adventures - Wacky Sports Challenge (USA).png
 Tiny Toon Adventures - Wacky Sports Challenge.png
+Todd McFarlane's Spawn _ The Video Game.png
+Tokimeki Memorial _ Densetsu no Ki no Shita de.png
 Tom & Jerry (USA).png
 Tom & Jerry.png
 Tommy Moe's Winter Extreme - Skiing and Snowboarding (USA).png
@@ -2067,12 +2162,18 @@ Top Gear 2.png
 Top Gear 3000 (USA).png
 Top Gear 3000.png
 Top Gear.png
+Top Management II.png
 Total Carnage (USA).png
 Total Carnage.png
+Tottemo! Lucky Man _ Lucky Cookie Roulette de Totsugekii.png
+Tower Dream.gif
 Toy Story (USA).png
 Toy Story.png
 Toys (USA).png
+Toys _ Let the Toy Wars begin!.png
 Toys.png
+Traverse _ Starlight & Prairie.gif
+Trinea.png
 Troddlers (USA).png
 Troddlers.png
 Troy Aikman NFL Football (USA).png
@@ -2085,22 +2186,29 @@ True Golf Classics - Wicked 18 (USA).png
 True Golf Classics - Wicked 18.png
 True Lies (USA).png
 True Lies.png
+Tsukikomori.png
+Tsuri Tarou.png
 Tuff E Nuff (USA).png
 Tuff E Nuff.png
 Turbo Toons (Europe).png
 Turbo Toons.png
+Turf Hero_ Just One Thing I Need.png
+Turf Memories.gif
 Turn and Burn - No-Fly Zone (USA).png
 Turn and Burn - No-Fly Zone.png
 Twisted Tales of Spike McFang, The (USA).png
 Twisted Tales of Spike McFang, The.png
 U.N. Squadron (USA).png
 U.N. Squadron.png
+Ultima - Kyouryuu Teikoku - The Savage Empire.gif
 Ultima - Runes of Virtue II (USA).png
 Ultima - Runes of Virtue II.png
 Ultima VI - The False Prophet (USA).png
 Ultima VI - The False Prophet.png
 Ultima VII - The Black Gate (USA).png
 Ultima VII - The Black Gate.png
+Ultima _ The Black Gate.png
+Ultima _ The False Prophet.png
 Ultimate Fighter (USA).png
 Ultimate Fighter.png
 Ultimate Mortal Kombat 3 (Europe).png
@@ -2108,9 +2216,11 @@ Ultimate Mortal Kombat 3 (USA).png
 Ultimate Mortal Kombat 3.png
 Ultraman - Towards the Future (USA).png
 Ultraman - Towards the Future.png
+Umi no Nushi Tsuri.png
 Uncharted Waters (USA).png
 Uncharted Waters - New Horizons (USA).png
 Uncharted Waters - New Horizons.png
+Uncharted Waters 2 _ New Horizons.png
 Uncharted Waters.png
 Uniracers (USA).png
 Uniracers.png
@@ -2125,6 +2235,8 @@ Utopia - The Creation of a Nation.png
 Uwol - Quest For Money (World) (Unl).png
 Vegas Stakes (USA).png
 Vegas Stakes.png
+Venom & Spider-Man _ Separation Anxiety.png
+Verne World.png
 Virtual Bart (USA).png
 Virtual Bart.png
 Virtual Soccer (Europe).png
@@ -2141,10 +2253,12 @@ WWF Super WrestleMania (USA).png
 WWF Super WrestleMania.png
 WWF WrestleMania - The Arcade Game (USA).png
 WWF WrestleMania - The Arcade Game.png
+Wally o Sagase! _ Ehon no Kuni no Daibouken.gif
 War 2410 (USA).png
 War 2410.png
 War 3010 - The Revolution (USA).png
 War 3010 - The Revolution.png
+Waratte Iitomo! Tamolympic.gif
 Wario's Woods (Europe).gif
 Wario's Woods (USA).gif
 Wario's Woods (USA).png
@@ -2165,6 +2279,7 @@ We're Back! - A Dinosaur's Story (USA).png
 We're Back! - A Dinosaur's Story.png
 WeaponLord (USA).png
 WeaponLord.png
+Wedding Peach.png
 Wheel of Fortune (USA).png
 Wheel of Fortune - Deluxe Edition (USA).png
 Wheel of Fortune - Deluxe Edition.png
@@ -2189,20 +2304,27 @@ Wing Commander - The Secret Missions.png
 Wing Commander.png
 Wings 2 - Aces High (USA).png
 Wings 2 - Aces High.png
+Winning Post 2 _ Program '96.png
+Winning Post 2.png
+Winning Post.png
 Winter Gold (Europe).png
 Winter Gold.png
 Winter Olympic Games - Lillehammer '94 (USA).png
 Winter Olympic Games - Lillehammer '94.png
+Wizap! _ Ankoku no Ou.png
 Wizard of Oz, The (USA).png
 Wizard of Oz, The.png
+Wizardry Gaiden IV_ Throb of the Demon's Heart.png
 Wizardry V - Heart of the Maelstrom (USA).png
 Wizardry V - Heart of the Maelstrom.png
+Wizardry VI _ Kindan no Mahitsu.gif
 Wolfchild (USA).png
 Wolfchild.png
 Wolfenstein 3D (USA).png
 Wolfenstein 3D.png
 Wolverine - Adamantium Rage (USA).png
 Wolverine - Adamantium Rage.png
+Wondrous Magic.png
 Wordtris (USA).png
 Wordtris.png
 World Class Rugby (Europe).png
@@ -2226,8 +2348,16 @@ X-Kaliber 2097 (USA).png
 X-Kaliber 2097.png
 X-Men - Mutant Apocalypse (USA).png
 X-Men - Mutant Apocalypse.png
+Xak _ The Art of Visual Stage.png
 Xardion (USA).png
 Xardion.png
+Yadamon - Wonderland Dream.gif
+Yakouchuu.gif
+Yam Yam.png
+Yokoyama Mitsuteru Sangokushi 2.png
+Yokoyama Mitsuteru Sangokushi Bangi _ Sugoroku Eiyuu-ki.png
+Yokoyama Mitsuteru Sangokushi.png
+Yokozuna Monogatari.png
 Yoshi no Cookie (En).gif
 Yoshi no Cookie (Japan) (En).gif
 Yoshi no Cookie - Kuruppon Oven de Cookie (Japan).gif
@@ -2246,13 +2376,24 @@ Young Merlin (USA).png
 Young Merlin.png
 Ys III - Wanderers from Ys (USA).png
 Ys III - Wanderers from Ys.png
+Yumemaboroshi no Gotoku.png
+Yuujin Janjuu Gakuen 2.png
+Yuujin Janjuu Gakuen.png
+Yuujin no Furi Furi Girls.gif
+Yuuyu no Quiz de Go! Go!.png
+Zakuro no Aji.png
+Zan II Spirits.gif
+Zan III Spirits.gif
+Zenkoku Juudan Ultra Shinri Game.png
 Zero the Kamikaze Squirrel (USA).png
 Zero the Kamikaze Squirrel.png
+Zig Zag Cat _ Dachou Club mo Oosawagi da.png
 Zombies Ate My Neighbors (USA).png
 Zombies Ate My Neighbors.png
 Zool - Ninja of the Nth Dimension (USA).png
 Zool - Ninja of the Nth Dimension.png
 Zoop (USA).png
 Zoop.png
+Zootto Mahjong!.gif
 deleteme.png
 nilbog.png
