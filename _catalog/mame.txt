@@ -2916,6 +2916,7 @@ altbeastj3d.png
 alu.png
 amatelas.png
 amazon.png
+amazont.gif
 ambush.png
 ambushh.png
 ambushj.png
@@ -3270,6 +3271,7 @@ bakubrkr.png
 bakutotu.png
 balcube.png
 ballbomb.png
+ballboy.gif
 ballbros.png
 bally_astrocade 2.png
 balonfgt.png
@@ -3781,6 +3783,7 @@ cabalbl2.png
 cabalus.png
 cabalus2.png
 cachat.png
+cactus.gif
 cadanglr.png
 cadash.png
 cadashf.png
@@ -5510,6 +5513,7 @@ futspy.png
 futurepinball.png
 fvipers2.gif
 fvipers2o.gif
+fx.gif
 g13knd.png
 ga2.png
 ga22play.png
@@ -5878,6 +5882,8 @@ gradius3a.png
 gradius3j.png
 gradius3js.png
 gradius4.png
+grainbow.gif
+grainbowk.gif
 grally.png
 grand sumo.png
 grasspin.png
@@ -5893,6 +5899,7 @@ grdianshs.png
 grdnstrm.png
 grdnstrmau.gif
 grdnstrmg.gif
+grdnstrmj.gif
 grdnstrmk.png
 grdnstrmv.png
 greatboxingrushup.png
@@ -6224,6 +6231,7 @@ hiimpactp.png
 himesiki.gif
 hipoly.png
 hippodrm.png
+hiryuken.gif
 hishouza.png
 histryma.png
 hitice.png
@@ -6831,6 +6839,8 @@ kof99p.png
 koikois.png
 koikois2.gif
 kok.png
+kokoroj.gif
+kokoroj2.gif
 kollon.png
 kollonc.png
 konam80a.png
@@ -6910,6 +6920,7 @@ kovshpd3dw.gif
 kovshpqszl.gif
 kovshpqszltw.gif
 kovshpzqhl.gif
+kovytzy.png
 kovytzyce.gif
 kovytzyws.gif
 kovytzywscw.gif
@@ -6973,6 +6984,7 @@ landmakr.png
 landmakrhe.gif
 landmakrj.gif
 landmakrp.png
+lans2004.gif
 laserbat.png
 lasso.png
 lastblad.png
@@ -8583,6 +8595,7 @@ pfghtj.png
 pgear.png
 pgearr1.png
 pgemeni.png
+pgm3in1.png
 pgmfrog.png
 pgoal.png
 phantasm.png
@@ -9262,6 +9275,13 @@ redclasha.png
 redclashk.png
 redearth.png
 redearthr1.png
+redhawk.gif
+redhawkb.gif
+redhawke.gif
+redhawkg.gif
+redhawki.gif
+redhawkk.gif
+redhawks.gif
 redhawksa.gif
 redlin2p.png
 redrobin.png
@@ -9288,8 +9308,15 @@ rescue.png
 retofinv.png
 retofinv1.png
 retofinv2.png
+retofinvb.png
+retofinvb1.png
+retofinvb2.png
+retofinvb3.png
 retropie.png
+revenger.png
+revngr84.gif
 revx.png
+revxp5.png
 rezon.png
 rezont.png
 rf2.png
@@ -9434,6 +9461,7 @@ rohga2.png
 rohgah.png
 rohgau.png
 roishtar.png
+rolcrush.gif
 roldfrog.png
 roldfroga.png
 rollace.gif
@@ -9550,8 +9578,10 @@ s1945k.png
 s1945p.png
 sabotenb.png
 sabotenba.png
+sadari.png
 safari.png
 safaria.png
+safarir.png
 safarirj.png
 sagaia.png
 sailormn.png
@@ -9576,6 +9606,9 @@ sailormo.png
 sailorwa.png
 sailorwr.png
 sailorws.png
+saiyugou.gif
+saiyugoub1.png
+saiyugoub2.png
 salamand.png
 salamandj.png
 salarymc.png
@@ -9586,6 +9619,8 @@ samesame2.png
 samesamecn.gif
 samesamenh.png
 sammy_atomiswave 2.png
+samsh5fe.gif
+samsh5pf.gif
 samsh5sp.gif
 samsh5sp.png
 samsh5sph.png
@@ -9594,15 +9629,22 @@ samsho.gif
 samsho.png
 samsho2.gif
 samsho2.png
+samsho2k.png
+samsho2ka.png
+samsho2pe.png
+samsho2sp.gif
 samsho3.gif
 samsho3.png
 samsho3h.png
 samsho4.gif
 samsho4.png
 samsho4k.png
+samsho4sp.gif
 samsho5.png
 samsho5b.png
 samsho5h.png
+samsho5x.gif
+samshoa.gif
 samshoh.png
 samurai.png
 samuraia.png
@@ -9610,17 +9652,20 @@ sandor.png
 sandscrp.png
 sandscrpa.png
 sandscrpb.png
+santaball.png
 sarge.png
 sarukani.png
 sasissu.png
 sasuke.png
 satansat.png
 satansata.png
+satansatind.gif
 saturn.png
 saturnzi.png
 sauro.png
 saurop.png
 savagere.png
+savagereb.gif
 sb2003.png
 sb2003a.png
 sbagman.png
@@ -9637,12 +9682,14 @@ sbishi.png
 sbishik.png
 sblast2b.png
 sbm.png
+sbmj.png
 sboblbobl.png
 sboblbobla.png
 sboblboblb.png
 sboblboblc.png
 sboblbobld.png
 sbomber.png
+sbombera.gif
 sbomberb.png
 sbowling.png
 sbrkout.png
@@ -9728,6 +9775,7 @@ scruiser.png
 scud.png
 scudau.png
 scudhamm.png
+scudhamma.gif
 scudp.png
 scudplus.png
 scummvm 2.png
@@ -9736,6 +9784,10 @@ sdgndmps.png
 sdi.png
 sdib.png
 sdibl.png
+sdibl2.png
+sdibl3.png
+sdibl4.png
+sdibl5.png
 sdodgeb.png
 sdojak.gif
 sdtennis.png
@@ -9747,6 +9799,7 @@ searchar.png
 searcharj.png
 searcharu.png
 searchey.png
+searcheya.png
 searchp2.png
 seawld.png
 seawldd1.png
@@ -9801,12 +9854,21 @@ sf2accp2.gif
 sf2accp2.png
 sf2amf.gif
 sf2amf.png
+sf2amf10.gif
 sf2amf2.gif
 sf2amf2.png
 sf2amf3.png
+sf2amf4.gif
+sf2amf5.gif
+sf2amf6.gif
+sf2amf7.gif
+sf2amf8.gif
+sf2amf9.gif
 sf2b.gif
 sf2b.png
 sf2b2.png
+sf2b3.gif
+sf2b4.gif
 sf2bhh.gif
 sf2bhh.png
 sf2ce.gif
@@ -9823,8 +9885,12 @@ sf2cebltw.png
 sf2ceds6.png
 sf2ceea.gif
 sf2ceea.png
+sf2ceeab2.gif
+sf2ceeabl.gif
 sf2ceja.gif
 sf2ceja.png
+sf2cejab2.gif
+sf2cejabl.gif
 sf2cejb.gif
 sf2cejb.png
 sf2cejc.gif
@@ -9835,10 +9901,22 @@ sf2cems6c.png
 sf2cet.png
 sf2ceua.gif
 sf2ceua.png
+sf2ceuab10.gif
+sf2ceuab11.gif
+sf2ceuab2.gif
+sf2ceuab3.gif
+sf2ceuab4.gif
+sf2ceuab5.gif
+sf2ceuab6.gif
+sf2ceuab7.gif
+sf2ceuab8.gif
+sf2ceuab9.gif
+sf2ceuabl.gif
 sf2ceub.gif
 sf2ceub.png
 sf2ceuc.gif
 sf2ceuc.png
+sf2ceucbl.gif
 sf2ceupl.png
 sf2dkot2.gif
 sf2dkot2.png
@@ -9864,6 +9942,8 @@ sf2hf.gif
 sf2hf.png
 sf2hfj.gif
 sf2hfj.png
+sf2hfjb.gif
+sf2hfjb2.gif
 sf2hfu.gif
 sf2hfu.png
 sf2j.gif
@@ -9879,9 +9959,13 @@ sf2jh.gif
 sf2jh.png
 sf2jl.gif
 sf2jl.png
+sf2jla.gif
 sf2koryu.gif
 sf2koryu.png
+sf2koryu2.gif
+sf2koryu3.gif
 sf2level.png
+sf2ly.gif
 sf2m1.gif
 sf2m1.png
 sf2m10.gif
@@ -9902,12 +9986,17 @@ sf2m8.gif
 sf2m8.png
 sf2m9.gif
 sf2m9.png
+sf2md.gif
 sf2mdt.gif
 sf2mdt.png
 sf2mdta.gif
 sf2mdta.png
 sf2mdtb.gif
 sf2mdtb.png
+sf2mdtc.gif
+sf2mega.gif
+sf2mega2.gif
+sf2mix.gif
 sf2mkot.png
 sf2qp1.gif
 sf2qp1.png
@@ -9918,18 +10007,28 @@ sf2rb2.gif
 sf2rb2.png
 sf2rb3.gif
 sf2rb3.png
+sf2rb4.gif
+sf2rb5.gif
+sf2rb6.gif
 sf2re.png
 sf2red.gif
 sf2red.png
+sf2red2.gif
+sf2reda.gif
 sf2redp2.png
 sf2rk.gif
 sf2rk.png
+sf2rk2.gif
 sf2rules.png
+sf2sl73a.gif
 sf2stt.gif
 sf2stt.png
 sf2thndr.gif
 sf2thndr.png
 sf2thndr2.png
+sf2tlona.gif
+sf2tlonb.gif
+sf2tlonc.gif
 sf2ua.gif
 sf2ua.png
 sf2ub.gif
@@ -9952,8 +10051,11 @@ sf2uk.png
 sf2um.png
 sf2v004.gif
 sf2v004.png
+sf2v0042.gif
+sf2v0043.gif
 sf2yyc.gif
 sf2yyc.png
+sf2yyc2.gif
 sfa.png
 sfa2.png
 sfa2u.png
@@ -10006,8 +10108,10 @@ sfiii3jr1.png
 sfiii3n.png
 sfiii3nr1.png
 sfiii3r1.png
+sfiii3th.png
 sfiii3u.png
 sfiii3ur1.png
+sfiii4n.gif
 sfiiia.png
 sfiiih.png
 sfiiij.png
@@ -10045,6 +10149,7 @@ sfz2b.png
 sfz2br1.png
 sfz2h.png
 sfz2j.png
+sfz2jd.gif
 sfz2jr1.png
 sfz2n.png
 sfz3a.png
@@ -10054,7 +10159,9 @@ sfz3jr1.png
 sfz3jr2.png
 sfza.png
 sfzb.png
+sfzbch.png
 sfzbr1.png
+sfzch.gif
 sfzh.png
 sfzj.png
 sfzjr1.png
@@ -10075,11 +10182,15 @@ shackled.png
 shadfrce.png
 shadfrcej.png
 shadfrcejv2.png
+shadfrceu.png
 shadowld.png
 shadoww.png
 shadowwa.png
 shangha2.png
+shangha3.gif
 shangha3j.png
+shangha3u.gif
+shangha3up.gif
 shanghai.png
 shanghss.png
 shangkid.png
@@ -10156,8 +10267,10 @@ shinoblda.png
 shinobldb.png
 shinobls.gif
 shinobls.png
+shinygld.gif
 shippumd.png
 shiryu2.png
+shisen.gif
 shisen2.gif
 shmups.png
 shngmtkb.png
@@ -10171,6 +10284,7 @@ shocktro.png
 shocktroa.gif
 shocktroa.png
 shogwarr.png
+shogwarrk.gif
 shogwarru.png
 shollow.png
 shollow2.png
@@ -10190,6 +10304,7 @@ shtridera.png
 shuffle.png
 shufshot.png
 shufshot137.png
+shufshot138.gif
 shufshot139.png
 shuttlei.png
 shuuz.png
@@ -10260,6 +10375,7 @@ skichamp.png
 skilldrp.png
 skimaxx.png
 skullfng.png
+skullfnga.gif
 skullfngj.png
 skullxbo.png
 skullxbo1.png
@@ -10287,10 +10403,12 @@ skylancr.png
 skylancre.png
 skylove.png
 skyraid.png
+skyrobo.gif
 skyshark.png
 skyskipr.png
 skysmash.png
 skysoldr.png
+skysoldrbl.gif
 slammast.png
 slammast2play.png
 slammastu.png
@@ -10298,10 +10416,12 @@ slapal.png
 slapbtjp.png
 slapbtuk.png
 slapfigh.png
+slapfigha.gif
 slapfighb1.png
 slapfighb2.png
 slapfighb3.png
 slapshot.png
+slapshtr.gif
 slikshot.png
 slipstrm.png
 slipstrmh.png
@@ -10310,6 +10430,7 @@ slithera.png
 sliver.png
 slmdunkj.gif
 slmdunkjd.png
+slspirit.png
 slyspy.png
 slyspy2.png
 slyspy3.png
@@ -10338,13 +10459,19 @@ snapjack.png
 snapper.png
 sncwgltd.png
 snes.png
+sngkace.gif
+sngkacea.gif
 snk_classics.png
 snk_neo_geo_aes 2.png
 snk_neo_geo_cd 2.png
 snk_neo_geo_mvs 2.png
 snk_neo_geo_pocket 2.png
+snowboar.png
+snowboara.gif
 snowbro2.png
 snowbro22play.png
+snowbro2b2.gif
+snowbro2ny.gif
 snowbro3.png
 snowbros.png
 snowbrosa.png
@@ -10361,6 +10488,7 @@ soccerss2play.png
 soccerssa.png
 soccerssj.png
 soccerssja.png
+sokoban.gif
 sokonuke.png
 sokyugrt.png
 solarfox.png
@@ -10369,13 +10497,18 @@ solarwar.png
 soldam.png
 soldamj.png
 soldivid.png
+soldividk.gif
 solfigtr.png
 solomon.png
 solomonj.png
+solrwarr.png
 solvalou.png
 sonic.png
 sonic2mb.png
 sonicbom.png
+sonicbomd.gif
+sonicfgt.gif
+sonicfgtj.gif
 sonicp.png
 sonicwi.png
 sonicwi2.png
@@ -10389,6 +10522,7 @@ sony_pocketstation 2.png
 sos.png
 sosterm.png
 sotsugyo.png
+sotsugyok.gif
 soulclb2.png
 soulclb3.png
 soulclbr.png
@@ -10418,7 +10552,10 @@ spaceace.png
 spaceacea.png
 spaceacea2.png
 spaceaceeuro.png
+spacebrd.png
+spacecho.png
 spacecr.png
+spacedem.gif
 spacedx.gif
 spacedx.png
 spacedxj.gif
@@ -10446,6 +10583,7 @@ spaceskr.png
 spacetrk.png
 spacetrkc.png
 spacewar.png
+spacewin.gif
 spacezap.png
 spacfury.png
 spacfurya.png
@@ -10455,6 +10593,7 @@ spacwalk.png
 spang.png
 spangbl.png
 spangj.png
+sparkman.gif
 sparkz.png
 spartanx.png
 spatter.png
@@ -10484,10 +10623,13 @@ spdodgeb.png
 speakres.png
 speakresb.png
 spec2k.png
+spec2kh.gif
+speccies.png
 spectar.png
 spectar1.png
 speedatk.png
 speedbal.png
+speedbala.png
 speedfrk.png
 speedrcr.png
 speedspn.png
@@ -10526,6 +10668,7 @@ spinkick.png
 spinlbrk.png
 spinlbrkj.png
 spinlbrku.png
+spinlbrkup.png
 spinmast.png
 spitboss.png
 splash.png
@@ -10572,6 +10715,7 @@ spyhuntpr.png
 spyhuntr.png
 spyu.png
 sqbert.png
+sqij.png
 sqix.png
 sqixb1.png
 sqixb2.png
@@ -10657,6 +10801,7 @@ sslam2play.png
 sslama.png
 ssmissin.png
 ssoldier.png
+ssonicbr.gif
 ssozumo.png
 sspacaho.png
 sspaceat.png
@@ -10666,6 +10811,7 @@ sspaceatc.png
 sspeedr.png
 sspiritj.png
 sspirits.png
+sspirtfc.gif
 ssprint.png
 ssprint1.png
 ssprint3.png
@@ -10704,11 +10850,14 @@ ssrj.png
 sss.png
 sstingry.png
 sstrangr.png
+sstrangr2.gif
 sstrike.png
 sstriker.png
 sstrikera.png
 stactics.png
 stadhero.png
+stadhr96.gif
+stadhr96u.gif
 stagger1.png
 stakwin.png
 stakwin2.png
@@ -10720,6 +10869,7 @@ starcas1.png
 starcase.png
 starcasp.png
 starcrus.png
+starfght.gif
 starfgmc.png
 starfigh.png
 starfir2.png
@@ -10770,6 +10920,8 @@ statriv2v.png
 statriv4.png
 stdragon.png
 stdragona.png
+stdragonb.png
+stealsee.gif
 steam.png
 steeltal.png
 steeltal1.png
@@ -10777,6 +10929,7 @@ steeltalg.png
 steelwkr.png
 stellcas.png
 stera.png
+stfight.gif
 stfighta.gif
 stfm.png
 stfm110.png
@@ -10796,6 +10949,7 @@ stoffyu.png
 stompin.png
 stonebal.png
 stonebal2.png
+stonebal2o.png
 storming.png
 storminga.gif
 strahl.png
@@ -10920,6 +11074,9 @@ svcplus.png
 svcplusa.png
 svcsplus.png
 svf.png
+svg.png
+svghk.png
+svgpcb.png
 svolley.png
 svolleyk.png
 svolleyu.png
@@ -11953,6 +12110,7 @@ wndrplnt.png
 wof.png
 wof2play.png
 wofa.png
+wofabla.gif
 wofhfh.png
 wofj.png
 wofr1.png
