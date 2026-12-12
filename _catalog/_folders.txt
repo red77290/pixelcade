@@ -23,6 +23,7 @@ capcom_play_system_ii
 capcom_play_system_iii
 casio_pv-1000
 cave
+channel_f
 coleco
 console
 daphne
@@ -77,6 +78,7 @@ nintendo_super_famicom
 nintendo_switch
 nintendo_wii
 nintendo_wii_u
+o2em
 odyssey
 openbor
 pc
@@ -128,5 +130,6 @@ windows_indie
 wonderswan
 wonderswancolor
 wow_action_max
+x68000
 zaccaria
 zinc
