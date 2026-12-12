@@ -1,5 +1,6 @@
 1991 Du Ma Racing (China) (Translated En).png
 4 Nin uchi Mahjong (Japan) (Translated En).png
+Adian no Tsue.png
 Advanced Dungeons & Dragons - Dragons of Flame (Japan) (Translated En).png
 Ai Senshi Nicol (Japan) [b].png
 Airwolf (Japan) (Translated En).png
@@ -8,6 +9,7 @@ Akira (Japan) (Translated En).png
 Akumajou Densetsu (Japan) (Translated En).png
 Akumajou Dracula (Japan) (v1.2) [b].png
 Akumajou Special - Boku Dracula-kun (Japan) (Translated En).png
+Akuu Senki Raijin.gif
 All Night Nippon Super Mario Brothers (Japan) (Promotion Cart).png
 American Dream (Japan) (Translated En).png
 Ankoku Shinwa - Yamato Takeru Densetsu (Japan) (Translated En).png
@@ -24,11 +26,17 @@ Atlantis no Nazo (Japan).png
 Attack Animal Gakuen (Japan) (Translated En).png
 B-Wings (Japan).png
 Babel no Tou (Japan).png
+Backgammon.png
+Bakutoushi Patton-kun.png
 Ballblazer (Japan).png
 Baltron (Japan).png
 Banana (Japan) (Translated En).png
 Bats & Terry (Japan) (Translated En).png
 Battle City (Japan).png
+Big Challenge! Dogfight Spirit.png
+Big Challenge! Go! Go! Bowling.png
+Big Challenge! Gun Fighter.png
+Big Challenge! Juudou Senshuken.png
 Binary Land (Japan).png
 Bio Force Ape (Japan) (Proto).png
 Bio Miracle Bokutte Upa (Japan).png
@@ -45,6 +53,7 @@ Blodia Land - Puzzle Quest (Japan).png
 Bloody Warriors - Shan-Go no Gyakushuu (Japan) (Translated En).png
 Bokosuka Wars (Japan).png
 Booby Kids (Japan).png
+Breeder.png
 Cadillac (Japan) (Translated En).png
 Captain Silver (Japan) (Translated En).png
 Captain Tsubasa Vol. II - Super Striker (Japan) (Translated En).png
@@ -56,12 +65,14 @@ Chaos World (Japan) (Translated En).png
 Chess Academy (China) (Translated En).png
 Chester Field - Ankoku Shin e no Chousen (Japan) (Translated En).png
 Chiisana Obake - Acchi Socchi Kocchi (Japan) (Translated En).png
+Chitei Tairiku Orudora.png
 Cho Jiku Yosai Macross (Japan).png
 Choplifter (Japan).png
 Choujin Sentai - Jetman (Japan) (Translated En).png
 Choujinrou Senki Warwolf (Japan) (Translated En).png
 Chuuka Taisen (Japan) (Translated En).png
 Circus Charlie (Japan).png
+Cleopatra no Mahou.png
 Cocona World (Japan).png
 Cocoron (Japan) (Translated En).png
 Columbus - Ougon no Yoake (Japan) (Translated En).png
@@ -76,8 +87,10 @@ Dai Meiro - Meikyuu no Tatsujin (Japan) (Translated En).png
 Dai-2-Ji Super Robot Taisen (Japan) (Translated En).png
 Daisenryaku (Japan) (Translated En).png
 Daiva Story 6 - Imperial of Nirsartia (Japan) (Translated En).png
+Dandy - Zeuon no Fukkatsu.png
 Dark Lord (Japan) (Translated En).png
 Dash Yarou (Japan) (Translated En).png
+Dead Zone.gif
 Deblock (Japan).png
 Deep Dungeon - Madou Senki (Japan) [b].png
 Deep Dungeon II - Yuushi no Monshou (Japan) (v1.1) [b].png
@@ -96,6 +109,7 @@ Donkey Kong Jr. (Japan) (Disk Writer).png
 Door Door (Japan).png
 Doraemon (Japan) (Translated En).png
 Doraemon - Giga Zombie no Gyakushuu (Japan) (Translated En).png
+Doremikko.png
 Dough Boy (Japan).png
 Downtown Special - Kunio-kun no Jidaigeki Da yo Zenin Shuugou! (Japan) (Translated En).png
 Dr. Chaos - Jigoku no Tobira (Japan) [b].png
@@ -116,6 +130,7 @@ Dynamite Bowl (Japan).png
 Egger Land (Japan) [b].png
 Eggerland - Meikyuu no Fukkatsu (Japan) (Translated En).png
 Egypt (Japan) (Translated En).png
+Electrician.png
 Elnark no Zaihou (Japan) (Translated En).png
 Elysion (Japan) (Translated En).png
 Emi-chan no Moero Yakyuuken! (Japan) (Unl).png
@@ -131,12 +146,29 @@ Exciting Soccer - Konami Cup (Japan) [b].png
 Exed Exes (Japan).png
 Exerion (Japan).png
 F-1 Race (Japan).png
+Fairytale.png
 Falsion (Japan).png
+Famicom Grand Prix - F1 Race.png
 Famicom Grand Prix II - 3D Hot Rally (Japan).png
+Famicom Mukashibanashi - Shin Onigashima - Zenpen.png
+Famicom Mukashibanashi - Yuuyuuki - Kouhen.png
+Famicom Mukashibanashi - Yuuyuuki - Zenpen.png
+Famicom Mukashibanashi _ Shin Onigashima, Kouhen.png
+Famicom Tantei Club - Kieta Koukeisha - Zenpen.png
+Famicom Tantei Club Part II _ Ushiro ni Tatsu Shoujo, Kouhen.png
+Famicom Tantei Club Part II _ Ushiro ni Tatsu Shoujo, Zenpen.png
+Famicom Tantei Club _ Kieta Koukeisha, Kouhen.png
 Famicom Wars (Japan) (Translated En).png
+Family Composer.png
 Family Computer Golf Japan Course (Japan).png
 Family Computer Golf U.S. Course (Japan).png
 Family Computer Othello (Japan).png
+Famimaga Disk Vol. 1 - Hong Kong.gif
+Famimaga Disk Vol. 2 - Panic Space.gif
+Famimaga Disk Vol. 3 _ All 1.gif
+Famimaga Disk Vol. 4 - Clocks.gif
+Famimaga Disk Vol. 5 - Puyo Puyo.gif
+Famimaga Disk Vol. 6 - Janken Disk Jou.gif
 Fantasy Zone 2 - Opa-Opa no Namida (Japan).png
 Field Combat (Japan).png
 Final Commando - Akai Yousai (Japan).png
@@ -145,6 +177,7 @@ Final Fantasy III (Japan) (Translated En).png
 Final Fantasy VII (China) (Unl) (Translated En).png
 Final Lap (Japan).png
 Final Mission (Japan) (Translated En).png
+Fire Bam.png
 Fire Emblem (Japan) (Translated En).png
 Fire Emblem Gaiden (Japan) (Translated En).png
 Fire Rock (Japan).png
@@ -156,8 +189,11 @@ Formation Z (Japan).png
 Front Line (Japan).png
 Fudou Myouou Den (Japan) (Translated En).png
 Fushigi no Umi no Nadia (Japan) (Translated En).png
+Fuuun Shourin Ken _ Ankoku no Maou.gif
+Fuuun Shourin Ken.gif
 Fuzzical Fighter (Japan) (Translated En).png
 Galaxian (Japan).png
+Gall Force - Eternal Story.png
 Game Party (Japan).png
 Ganbare Goemon 2 (Japan) (Translated En).png
 Ganbare Goemon! - Karakuri Douchuu (Japan) (Translated En).png
@@ -168,8 +204,11 @@ Geimos (Japan).png
 Gekitotsu Yonku Battle (Japan).png
 Getsu Fuuma Den (Japan) (Translated En).png
 Ginga Denshou - Galaxy Odyssey (Japan).png
+Gokuraku Yuugi - Game Tengoku.png
 Golf '92, The (Japan) (Translated En).png
 Golf (Japan) (v1.1).png
+Golf - Japan Course.png
+Golf - US Course.gif
 Golf Club - Birdie Rush (Japan) (Translated En).png
 Golf, The - Bishoujo Classic (Japan) (Unl).png
 Goonies (Japan).png
@@ -177,7 +216,10 @@ Gorby no Pipeline Daisakusen (Japan) (Translated En).png
 Gradius II (Japan).png
 Grand Master (Japan) (Translated En).png
 Great Deal (Japan).png
+Green Beret.png
 Gyrodine (Japan).png
+Halley Wars.png
+Hao-kun no Fushigi na Tabi.png
 Hayama Reiko no Date de Blackjack (Japan) (Unl).png
 Hebereke (Japan) (Translated En).png
 Heisei Tensai Bakabon (Japan) (Translated En).png
@@ -187,8 +229,10 @@ Heracles no Eikou - Toujin Makyou Den (Japan) (Translated En).png
 Heracles no Eikou II - Titan no Metsubou (Japan) (Translated En).png
 Hi no Tori Hououhen - Gaou no Bouken (Japan) (Translated En).png
 Higemaru Makaijima - Nanatsu no Shima Daibouken (Japan) (Translated En).png
+Hikari Shinwa - Palthena no Kagami.gif
 Hikari Shinwa - Parthenon no Kagami (Japan) (v1.1) [b].png
 Hikari no Senshi Photon - The Ultimate Game on Planet Earth (Japan) (Translated En).png
+Hikaru Genji - Roller Panic.png
 Hirake! Ponkikki (Japan) (Translated En).png
 Hitler no Fukkatsu - Top Secret (Japan) (Translated En).png
 Hokuto no Ken (Japan) (Translated En).png
@@ -198,20 +242,26 @@ Honoo no Doukyuuji - Dodge Danpei 2 (Japan) (Translated En).png
 Hottaman no Chitei Tanken (Japan) (Translated En).png
 Hyaku no Sekai no Monogatari - The Tales on a Watery Wilderness (Japan) (Translated En).png
 Hyper Sports (Japan).png
+I Am a Teacher - Teami no Kiso.png
+I Am a Teacher _ Super Mario no Sweater.png
 Ice Hockey (Japan).png
 Idol Hotline - Nakayama Miho no Tokimeki High School (Japan).png
+Igo _ Kyuu Roban Taikyoku.png
 Ike Ike! Nekketsu Hockey-bu - Subette Koronde Dairantou (Japan) (Translated En).png
 Ikinari Musician (Japan).png
 Ikki (Japan).png
 Insector X (Japan) (Translated En).png
+Ishidou.gif
 J.League Fighting Soccer - The King of Ace Strikers (Japan).png
 J.League Winning Goal (Japan) (Translated En).png
 JJ - Tobidase Daisakusen Part II (Japan) (Translated En).png
+Jaaman Tanteidan_ Matonarikumi.png
 Jajamaru Gekimaden - Maboroshi no Kinmajou (Japan) (Translated En).png
 Jajamaru no Daibouken (Japan) (Translated En).png
 Jekyll Hakase no Houma ga Toki (Japan) (Translated En).png
 Jesus - Kyoufu no Bio Monster (Japan) (Translated En).png
 Jigoku Gokuraku Maru (Japan) (Translated En).png
+Jikai Shounen Met Mag.png
 Jikuu Yuuden - Debias (Japan) (Translated En).png
 Joy Mech Fight (Japan) (Translated En).png
 Jumbo Ozaki no Hole in One Professional (Japan).png
@@ -219,17 +269,21 @@ Just Breed (Japan) (Translated En).png
 Juuouki (Japan) (Translated En).png
 Juuryoku Soukou Metal Storm (Japan) (Translated En).png
 Juvei Quest (Japan) (Translated En).png
+Kaettekita Mario Bros.png
 Kaguya Hime Densetsu (Japan) (Translated En).png
 Kai no Bouken - The Quest of Ki (Japan) (Translated En).png
 Kaijuu Monogatari (Japan) (Translated En).png
 Kaiketsu Yancha Maru 2 - Karakuri Land (Japan) (Translated En).png
 Kaiketsu Yancha Maru 3 - Taiketsu! Zouringen (Japan) (Translated En).png
+Kalin no Tsurugi.png
+Kamen Rider Black - Taiketsu Shadow Moon.png
 Kanshakudama Nage Kantarou no Toukaidou Gojuusan Tsugi (Japan) (Translated En).png
 Karakuri Kengoden Musashi Lord - Karakuri Jin Hashiru! (Japan) (Translated En).png
 Karate Champ (Japan).png
 Karateka (Japan).png
 Karin no Tsurugi (Japan) [b].png
 Karnov (Japan) (Translated En).png
+Kattobi! Douji.png
 Kawa no Nushi Tsuri (Japan) (Translated En).png
 Keisan Game - Sansuu 1 Nen (Japan) (Translated En).png
 Keisan Game - Sansuu 3 Nen (Japan) (Translated En).png
@@ -239,11 +293,19 @@ Kekkyoku Nankyoku Daibouken (Japan) (Translated En).png
 Kero Kero Keroppi no Daibouken (Japan) (Translated En).png
 Kero Kero Keroppi no Daibouken 2 - Donuts Ike wa Oosawagi! (Japan) (Translated En).png
 Keroppi to Keroriinu no Splash Bomb! (Japan) (Translated En).png
+Kick Challenger_ Air Foot.png
+Kick and Run.png
 Kieta Princess (Japan).png
+Kiki Kaikai - Dotou Hen.gif
 King Kong 2 - Ikari no Megaton Punch (Japan) (Translated En).png
+Kinnikuman - Kinnikusei Oui Soudatsusen.png
 Kinnikuman - Muscle Tag Match (Japan) (Translated En).png
+Knight Lore - Majou no Ookami Otoko.png
 Knight Move (Japan).png
 Kobayashi Hitomi no Hold Up (Japan) (Unl).png
+Konamic Ice Hockey.png
+Konamic Tennis.png
+Koneko Monogatari - The Adventures of Chatran.png
 Kouryuu Densetsu Villgust Gaiden (Japan) (Translated En).png
 Kujaku Ou (Japan) (Translated En).png
 Kujaku Ou II (Japan) (Translated En).png
@@ -254,6 +316,7 @@ Labyrinth - Maou no Meikyuu (Japan) (Translated En).png
 Lagrange Point (Japan) (Translated En).png
 Layla (Japan).png
 Legend of Zelda 2, The - Link no Bouken (Japan) (v1.1).png
+Link no Bouken _ The Legend of Zelda 2.png
 Lipstick #.1 - Lolita Hen (Japan) (Unl).png
 Lipstick #.2 - Joshi Gakusei Hen (Japan) (Unl).png
 Lipstick #.3 - OL Hen (Japan) (Unl).png
@@ -262,17 +325,24 @@ Lipstick #.5 - Stewardess Hen (Japan) (Unl).png
 Lost Word of Jenny - Ushinawareta Message (Japan) (Translated En).png
 Lot Lot (Japan).png
 Lupin Sansei - Pandora no Isan (Japan) (Translated En).png
+Lutter.png
 Mad City (Japan) (Translated En).png
 Madoola no Tsubasa (Japan).png
+Madou Senki - Deep Dungeon.png
 Magic John (Japan) (Translated En).png
 Magical Doropie (Japan) (Translated En).png
+Magma Project _ Hacker.png
 Magnum Kikiippatsu - Empire City - 1931 (Japan).png
 MahaRaja (Japan) (Translated En).png
+Mahjong Kazoku.gif
+Mahjong.png
 Majin Eiyuuden Wataru Gaiden (Japan) (Translated En).png
 Majou Densetsu II - Daimashikyou Galious (Japan) (Translated En).png
 Mappy (Japan).png
 Mappy Kids (Japan) (Translated En).png
+Marchen Veil.png
 Matendouji (Japan) (Translated En).png
+Matou no Houkai - The Hero of Babel.png
 Meikyuu Jiin Dababa (Japan).png
 Metro-Cross (Japan).png
 Metroid (Japan) (v1.2) [b].png
@@ -289,7 +359,9 @@ Moai-Kun (Japan) (Translated En).png
 Moero TwinBee - Cinnamon Hakase wo Sukue! (Japan).png
 Momotarou Densetsu (Japan) (Translated En).png
 Monitor Puzzle Kineko, The - Kinetic Connection (Japan).png
+Monitor Puzzle Kineko, The - Kinetic Connection II.gif
 Monty on the Run - Monty no Doki Doki Dai Dassou (Japan) [b].png
+Moon Ball Magic.png
 Moon Crystal (Japan) (Translated En).png
 Mother (Japan) (Translated En).png
 Motocross Champion (Japan) (Translated En).png
@@ -298,8 +370,14 @@ Mouryou Senki Madara (Japan) (Translated En).png
 Musashi no Bouken (Japan) (Translated En).png
 Nagagutsu o Haita Neko - Sekai Isshuu 80 Nichi Daibouken (Japan).png
 Nakayoshi to Issho (Japan) (Translated En).png
+Namida no Soukoban Special.png
+Nankin no Adventure.png
 Nazo no Kabe - Block Kuzushi (Japan) [b].png
 Nazo no Murasame Jou (Japan).png
+Nazoler Land - Dainigou.gif
+Nazoler Land - Daisangou.gif
+Nazoler Land - Soukangou.gif
+Nazoler Land Special!! _ Quiz Ou wo Sagase.png
 Nazoraa Land Dai 2 Gou (Japan) (Nazo Magazine Disk).png
 Nazoraa Land Dai 3 Gou (Japan) (Nazo Magazine Disk) [b].png
 Nazoraa Land Soukan Gou (Japan) (Nazo Magazine Disk) [b].png
@@ -318,14 +396,18 @@ Ninjara Hoi! (Japan) (Translated En).png
 Nuts & Milk (Japan).png
 Obake no Q Tarou - Wan Wan Panic (Japan) (Translated En).png
 Oishinbo - Kyukyoku no Menu 3bon Syoubu (Japan) (Translated En).png
+Omoikkiri Tanteidan HaadoGumi - Matenrou no Chousenjou.gif
 Onyanko Town (Japan).png
+Otocky.png
 Paaman Part 2 - Himitsu Kessha Madoodan o Taose! (Japan) (Translated En).png
 Pac-Land (Japan).png
 Pachicom (Japan).png
+Pachinko GP.gif
 Palamedes II - Star Twinkles (Japan) (Translated En).png
 Parallel World (Japan) (Translated En).png
 Paris-Dakar Rally Special (Japan) (Translated En).png
 Parodius Da! (Japan) (Translated En).png
+Patlabor _ The Mobile Police, Dai 2 Shoutai Shutsudou Seyo!.png
 Peepar Time (Japan).png
 Penguin-Kun Wars (Japan) (Translated En).png
 Perfect Bowling (Japan).png
@@ -336,17 +418,28 @@ Popeye no Eigo Asobi (Japan) (Translated En).png
 Portopia Renzoku Satsujin Jiken (Japan) (Translated En).png
 Power Blazer (Japan) (Translated En).png
 Power Soccer (Japan).png
+Pro Golfer Saru - Kage no Tournament.png
 ProWres - Famicom Wrestling Association (Japan) [b].png
 Professional Mahjong Gokuu (Japan).png
+Pulsar no Hikari - Space Wars Simulation.png
+Putt Putt Golf.gif
 Puyo Puyo (Japan) (Translated En).png
 Puzslot (Japan).png
+Puzzle Boys.png
 Quarth (Japan).png
 Radia Senki - Reimei Hen (Japan) (Translated En).png
+Radical Bomber!! Jirai-kun.png
+Reflect World.png
+Relics - Ankoku Yousai.png
+Replicart.png
 Risa no Yousei Densetsu (Japan).png
 Robocco Wars (Japan) (Translated En).png
 Rockman 2 - Dr. Wily no Nazo (Japan) (Translated En).png
+Roger Rabbit.png
 Romancia (Japan) (Translated En).png
 Route-16 Turbo (Japan).png
+SD Gundam World - Gachapon Senshi - Scramble Wars.gif
+SD Gundam World _ Gachapon Senshi, Scramble Wars, Map Collection.gif
 SD Keiji - Blader (Japan) (Translated En).png
 Sailor Fuku Bishoujo Zukan Vol. 1 (Japan) (Unl).png
 Sailor Fuku Bishoujo Zukan Vol. 3 (Japan) (Unl).png
@@ -360,6 +453,8 @@ Samurai Sword (Japan) [b].png
 Sanrio Carnival 2 (Japan) (Translated En).png
 Sanrio Cup - Pon Pon Volley (Japan) (Translated En).png
 Sansara Naga (Japan) (Translated En).png
+Santa Claus no Takarabako.png
+Seiken_ Psycho Calibur.png
 Seirei Gari (Japan) (Translated En).png
 Shanghai (Japan).png
 Shanghai II (Japan).png
@@ -367,10 +462,12 @@ Shikinjou (Japan) (Translated En).png
 Shinsenden (Japan) (Translated En).png
 Shufflepuck Cafe (Japan) (Translated En).png
 Silva Saga (Japan) (Translated En).png
+Silviana - Ai Ippai no Little Angel.png
 Sky Destroyer (Japan).png
 Smash Ping Pong (Japan) [b].png
 Soccer (Japan).png
 Softball Tengoku (Japan) (Translated En).png
+Solomon no Kagi.png
 Son Son (Japan).png
 Space Harrier (Japan).png
 Space Invaders (Japan).png
@@ -384,9 +481,11 @@ Star Wars (Japan) (Namco) (Translated En).png
 Sted - Iseki Wakusei no Yabou (Japan) (Translated En).png
 Stick Hunter - Exciting Ice Hockey (Japan).png
 Sugoro Quest - Dice no Senshitachi (Japan) (Translated En).png
+Suishou no Ryuu.png
 Summer Carnival '92 - Recca (Japan) (Translated En).png
 Super Arabian (Japan).png
 Super Black Onyx (Japan).png
+Super Boy Allan.png
 Super Contra 7 (China) (Unl) (Translated En).png
 Super Donkey Kong - Xiang Jiao Chuan (China) (Unl) (Translated En).png
 Super Dyna'mix Badminton (Japan).png
@@ -403,8 +502,14 @@ Taiyou no Yuusha Fighbird (Japan) (Translated En).png
 Takahashi Meijin no Bouken Jima IV (Japan) (Translated En).png
 Takahashi Meijin no Bugutte Honey (Japan).png
 Takeshi no Chousenjou (Japan) (Translated En).png
+Tama & Friends - Sanchoume Daibouken.gif
 Tanigawa Kouji no Shougi Shinan II - Meijin heno Michi (Japan).png
+Tanigawa Kouji no Shougi Shinan II _ Meijin e no Michi.gif
+Tantei Jinguuji Saburou - Kiken na Futari - Kouhen.png
+Tantei Jinguuji Saburou - Shinjuku Chuuou Kouen Satsujin Jiken.png
+Tantei Jinguuji Saburou _ Kiken na Futari, Zenpen.png
 Tao (Japan) (Translated En).png
+Tarot.png
 Tashiro Masashi no Princess ga Ippai (Japan) (Translated En).png
 Tenchi wo Kurau II - Shokatsu Koumei Den (Japan) (Translated En).png
 Tennis (Japan).png
@@ -412,18 +517,28 @@ Tetrastar - The Fighter (Japan) (Translated En).png
 Tetris (Bulletproof) (Japan).png
 Tetris 2 + Bombliss (Japan).png
 Thexder (Japan).png
+Time Twist - Rekishi no Katasumi de... - Zenpen.gif
+Time Twist _ Rekishi no Katasumi de..., Kouhen.gif
 Time Zone (Japan) (Translated En).png
 Titan (Japan).png
+Titanic Mystery - Ao no Senritsu.png
+Tobidase Daisakusen.gif
 Tokkyuu Shirei Solbrain (Japan) (Translated En).png
+Tooyama no Kinsan Space Chou - Mr. Gold.gif
 Top Rider (Japan).png
+Topple Zip.png
 Toukon Club (Japan) (Translated En).png
 Tower of Druaga, The (Japan).png
 Transformers - Convoy no Nazo (Japan) (Translated En).png
+Transformers - The Headmasters.png
 Triathron, The (Japan).png
 TwinBee (Japan) (Disk Writer).png
 TwinBee (Japan).png
 TwinBee 3 - Poko Poko Daimaou (Japan) (Translated En).png
 Uchuu Keibitai SDF (Japan).png
+Ultraman 2 - Shutsugeki Katokutai.gif
+Ultraman Club _ Chikyuu Dakkan Sakusen.png
+Ultraman _ Kaijuu Teikoku no Gyakushuu.png
 Urusei Yatsura - Lum no Wedding Bell (Japan) (Translated En).png
 Valis - The Fantastic Soldier (Japan) (Translated En).png
 Valkyrie no Bouken - Toki no Kagi Densetsu (Japan) (Translated En).png
@@ -434,12 +549,14 @@ Wagyan Land 2 (Japan) (Translated En).png
 Wai Wai World (Japan) (Translated En).png
 Wai Wai World 2 - SOS!! Paseri Jou (Japan) (Translated En).png
 Wanpaku Kokkun no Gourmet World (Japan) (Translated En).png
+Wardner no Mori.png
 Warpman (Japan).png
 Wily & Light no Rockboard - That's Paradise (Japan) (Translated En).png
 Wit's (Japan) (Translated En).png
 Woody Poko (Japan) (Translated En).png
 Yie Ar Kung-Fu (Japan).png
 Youkai Club (Japan) (Translated En).png
+Youkai Yashiki.png
 Ys (Japan) (Translated En).png
 Ys II - Ancient Ys Vanished - The Final Chapter (Japan) (Translated En).png
 Ys III - Wanderers from Ys (Japan) (Translated En).png
