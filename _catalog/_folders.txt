@@ -83,6 +83,7 @@ odyssey
 openbor
 pc
 pcengine
+pico
 pinball_arcade
 pinball_fx
 pinball_fx2
