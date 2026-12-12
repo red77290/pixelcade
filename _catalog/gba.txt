@@ -1072,11 +1072,22 @@ Nyan Nyan Nyanko no NyanCollection.png
 Ochaken Kururin - Honwaka Puzzle de Hotto Shiyo.png
 Ochaken no Bouken-jima - Honwaka Yume no Island.png
 Ochaken no Heya.png
+Ochaken no Yume Bouken.png
 Oddworld - Munch's Oddysee (USA, Europe).png
+Ohanaya-san Monogatari GBA - Iyashikei Ohanaya-san Ikusei Game.png
+Ojarumaru - Gekkouchou Sanpo de Ojaru.png
+Okumanchouja Game - Nottori Daisakusen!.gif
 One Piece (USA).png
 Onimusha Tactics (USA).png
+Onmyou Taisenki - Zeroshiki.png
 Open Season (USA) (En,Fr,Es).png
 Operation Armored Liberty (USA).png
+Oriental Blue - Ao no Tengai.png
+Oshaberi Inko Club.png
+Oshare Princess 2.png
+Oshare Princess 3.png
+Oshare Princess 5.png
+Oshare Princess.png
 Over the Hedge (USA).png
 Over the Hedge - Hammy Goes Nuts! (USA).png
 Ozzy & Drix (USA).png
@@ -1086,6 +1097,7 @@ Pac-Man World (USA).png
 Pac-Man World 2 (USA).png
 Paws & Claws - Best Friends - Dogs & Cats (USA).png
 Paws & Claws - Pet Resort (USA).png
+Paws & Claws - Pet Vet.gif
 Payback (Europe) (En,Fr,De,Es,It).png
 Penny Racers (Europe).png
 Peter Pan - Return to Neverland (USA).png
@@ -1095,13 +1107,17 @@ Petz Vet (USA).png
 Phalanx (USA).png
 Phantasy Star Collection (USA).png
 Phil of the Future (USA).png
+Pia Carrot e Youkoso!! 3.3.gif
 Piglet's Big Game (USA).png
+Pikapika Nurse Monogatari - Nurse Ikusei Game.png
 Pinball Advance (Europe) (En,Fr,De,Es,It).png
 Pinball Challenge Deluxe (Europe).png
 Pinball Tycoon (USA).png
 Pinball of the Dead, The (USA).png
 Pink Panther - Pinkadelic Pursuit (USA).png
+Pinky Monkey Town.gif
 Pinky and the Brain - The Masterplan (Europe) (En,Fr,De,Es,It).png
+Pinobee & Phoebee.gif
 Pinobee - Wings of Adventure (USA, Europe).png
 Pippa Funnell - Stable Adventure (Europe) (En,Fr).png
 Pippa Funnell 2 (Europe) (En,Fr).png
@@ -1111,9 +1127,12 @@ Pitfall - The Lost Expedition (USA).png
 Pitfall - The Mayan Adventure (USA, Europe).png
 Planet Monsters (USA) (En,Fr,De,Es,It,Nl).png
 Planet of the Apes (USA) (En,Fr,De,Es,It,Nl).png
+Play Novel _ Silent Hill.png
+Play-Yan Micro.gif
 Pocket Dogs (USA).png
 Pocket Music (Europe) (En,Fr,De,Es,It).png
 Pocket Professor - Kwik Notes - Vol. 1 (USA).png
+Pocket Professor - Kwik Notes - Volume One.gif
 Pocky & Rocky with Becky (USA).png
 Pokemon - Emerald Version (USA, Europe).png
 Pokemon - Fire Red Version (USA, Europe) (Rev 1).png
@@ -1127,6 +1146,13 @@ Polarium Advance (USA).png
 Polly Pocket! - Super Splash Island (USA) (Vivendi).png
 Popeye - Rush for Spinach (USA, Europe) (En,Fr,De,Es,It).png
 Postman Pat and the Greendale Rocket (Europe) (En,No,Da).png
+Power Poke Dash.gif
+Power Pro Kun Pocket 1, 2.png
+Power Pro Kun Pocket 3.png
+Power Pro Kun Pocket 4.png
+Power Pro Kun Pocket 5.gif
+Power Pro Kun Pocket 6.gif
+Power Pro Kun Pocket 7.gif
 Power Rangers - Dino Thunder (USA, Europe).png
 Power Rangers - Ninja Storm (USA).png
 Power Rangers - Time Force (USA, Europe).png
@@ -1142,13 +1168,21 @@ Premier Manager 2005-2006 (Europe) (En,Fr,De,It).png
 Prince of Persia - The Sands of Time & Lara Croft Tomb Raider - The Prophecy (Europe) (En,Fr,De,Es,It,Nl+En,Fr,De,Es,It).png
 Prince of Persia - The Sands of Time (USA) (En,Fr,Es).png
 Princess Natasha - Student, Secret Agent, Princess (USA).png
+Pro Mahjong Tsuwamono GBA.gif
+Pro Yakyuu Team o Tsukurou! Advance.png
 Proud Family, The (USA).png
+PukuPuku Tennen Kairanban - Koi no Cupid Daisakusen.png
+PukuPuku Tennen Kairanban - Youkoso! Illusion Land he.gif
+PukuPuku Tennen Kairanban.png
 Punch King - Arcade Boxing (USA).png
 Puppy Luv - Spa and Resort (USA).png
 Puyo Pop (USA) (En,Ja).png
 Puyo Pop Fever (Europe) (En,Fr,De,Es,It).png
+Puzzle & Tantei Collection.gif
+Pyuu to Fuku! Jaguar - Byoo to Deru! Megane-kun.png
 Quad Desert Fury (USA, Europe).png
 R-Type III - The Third Lightning (USA).png
+RPG Tsukuru Advance.png
 Racing Fever (Europe) (En,De,Es,It).png
 Racing Gears Advance (USA).png
 Rampage - Puzzle Attack (USA, Europe).png
@@ -1163,9 +1197,13 @@ Rayman Advance (USA) (En,Fr,De,Es,It).png
 Razor Freestyle Scooter (USA).png
 Ready 2 Rumble Boxing - Round 2 (USA).png
 Rebelstar - Tactical Command (USA).png
+Recca no Honoo _ The Game.png
 Reign of Fire (USA) (En,Fr,De,Es,It).png
+Relaxuma na Mainichi.png
 Rescue Heroes - Billy Blazes! (USA).png
 Revenge of Shinobi, The (USA).png
+Revenge of the Smurfs, The.png
+Rhythm Tengoku.png
 Ripping Friends, The (USA, Europe).png
 River City Ransom EX (USA).png
 Riviera - The Promised Land (USA).png
@@ -1182,21 +1220,32 @@ Rock'em Sock'em Robots (USA).png
 Rocket Power - Beach Bandits (USA, Europe).png
 Rocket Power - Dream Scheme (USA, Europe).png
 Rocket Power - Zero Gravity Zone (USA).png
+Rockman EXE 4.5 - Real Operation.gif
 Rocky (USA) (En,Fr,De,Es,It).png
 Rugrats - Castle Capers (USA, Europe).png
 Rugrats - Go Wild (USA, Europe).png
 Rugrats - I Gotta Go Party (USA, Europe).png
 SD Gundam Force (USA).png
+SD Gundam G Generation Advance.png
 SSX 3 (USA, Europe).png
 SSX Tricky (USA, Europe) (En,Fr,De).png
 Sabre Wulf (USA).png
 Sabrina - The Teenage Witch - Potion Commotion (USA) (En,Fr,Es).png
+Saibara Rieko no Dendou Mahjong.png
+Sakura Momoko no UkiUki Carnival.gif
 Salt Lake 2002 (USA) (En,Fr,De,Es,It,Nl).png
+Samsara Naga 1x2.gif
 Samurai Deeper Kyo (USA).png
+Samurai Evolution - Oukoku Geist.png
 Samurai Jack - The Amulet of Time (USA, Europe).png
+Sangokushi - Eiketsuden.gif
+Sangokushi - Koumeiden.gif
+Sangokushi.png
+Sanrio Puroland _ All Characters.png
 Santa Claus Jr. Advance (Europe).png
 Santa Claus Saves the Earth (Europe).png
 Santa Clause 3, The - The Escape Clause (USA).png
+Scan Hunter - Sennen Kaigyo o Oe!.png
 Scooby-Doo (USA).png
 Scooby-Doo 2 - Monsters Unleashed (USA, Europe).png
 Scooby-Doo and the Cyber Chase (USA, Europe).png
@@ -1211,18 +1260,41 @@ Secret Agent Barbie - Royal Jewels Mission (USA).png
 Sega Arcade Gallery (USA).png
 Sega Rally Championship (USA).png
 Sega Smash Pack (USA).png
+Sengoku Kakumei Gaiden.png
+Sennen Kazoku.png
+Sentouin Yamada Hajime.png
 Serious Sam Advance (USA) (En,Fr,De).png
 Shaman King - Legacy of the Spirits - Soaring Hawk (USA).png
 Shaman King - Legacy of the Spirits - Sprinting Wolf (USA).png
 Shaman King - Master of Spirits (USA).png
 Shaman King - Master of Spirits 2 (USA).png
+Shaman King Card Game - Chou Senjiryakketsu 2.png
+Shaman King Card Game _ Chou Senjiryakketsu 3.png
 Shamu's Deep Sea Adventures (USA).png
+Shanghai Advance.gif
+Shantae Advance _ Risky Revolution.gif
 Shark Tale (USA, Europe).png
 Shaun Palmer's Pro Snowboarder (USA, Europe).png
 Sheep (Europe) (En,Fr,De,Es,It).png
+Shifting Gears - Road Trip.gif
+Shikakui Atama o Maruku Suru. Advance - Kokugo, Sansuu, Shakai, Rika.gif
+Shikakui Atama o Maruku Suru. Advance _ Kanji, Keisan.gif
+Shimura Ken no Baka Tonosama - Bakushou Tenka Touitsu Game.gif
+Shin Bokura no Taiyou - Gyakushuu no Sabata.png
+Shin Kisekae Monogatari.png
+Shin Megami Tensei - Devil Children - Messiah Riser.gif
+Shin Megami Tensei - Devil Children - Puzzle de Call!.gif
+Shin Megami Tensei Devil Children _ Honoo no Sho.png
+Shin Megami Tensei Devil Children _ Koori no Sho.png
+Shin Megami Tensei II.png
+Shin Megami Tensei.png
+Shin Nihon Pro Wrestling - Toukon Retsuden Advance.png
+Shingata Medarot - Kabuto Version.png
+Shingata Medarot _ Kuwagata Version.png
 Shining Force - Resurrection of the Dark Dragon (USA).png
 Shining Soul (USA).png
 Shining Soul II (USA).png
+Shiren Monsters Netsal.png
 Shrek - Hassle at the Castle (USA) (En,Fr,De,Es,It,Nl).png
 Shrek - Reekin' Havoc (USA) (En,Fr,De,Es,It,Nl).png
 Shrek - Smash n' Crash Racing (USA).png
@@ -1233,19 +1305,30 @@ Shrek 2 - Beg for Mercy (USA, Europe).png
 Shrek the Third (USA).png
 Sigma Star Saga (USA, Europe).png
 Silent Scope (USA) (En,Fr,De,Es,It).png
+Silk to Cotton.gif
 Sim City 2000 (USA).png
+Simple 2960 Tomodachi Series Vol. 1 - The Table Game Collection - Mahjong, Shougi, Hanafuda, Rev.gif
+Simple 2960 Tomodachi Series Vol. 2 - The Block Kuzushi.gif
+Simple 2960 Tomodachi Series Vol. 3 - The Itsudemo Puzzle - Massugu Soroete Straws.gif
+Simple 2960 Tomodachi Series Vol. 4 - The Trump - Minna de Asoberu 12 Shurui no Trump Game.gif
 Simpsons, The - Road Rage (USA, Europe).png
 Sims 2, The (USA, Europe) (En,Fr,De,Es,It,Nl).png
 Sims 2, The - Pets (USA, Europe).png
 Sims, The - Bustin' Out (USA, Europe) (En,Fr,De,Es,It,Nl).png
+Sister Princess _ RePure.gif
 Sitting Ducks (USA) (En,Fr,De,Es,It,Nl).png
 Sky Dancers - They Magically Fly! (USA).png
+Slime Morimori Dragon Quest - Shougeki no Shippo Dan.png
+Slot! Pro 2 Advance _ GoGo Juggler & New Tairyou.png
+Slot! Pro Advance - Takarabune & Ooedo Sakurafubuki 2.gif
 Smashing Drive (USA).png
 Smuggler's Run (USA).png
 Smurfs, The - The Revenge of the Smurfs (Europe) (En,Fr,De,Es,It,Nl).png
+Snap Kid's.png
 Snood (USA).png
 Snood 2 - On Vacation (USA).png
 Soccer Kid (USA, Europe).png
+Soccer Mania.png
 Sonic Advance (USA) (En,Ja).png
 Sonic Advance 2 (USA) (En,Ja,Fr,De,Es,It).png
 Sonic Advance 3 (USA) (En,Ja,Fr,De,Es,It).png
@@ -1254,6 +1337,7 @@ Sonic Pinball Party (USA) (En,Ja,Fr,De,Es,It).png
 Sonic the Hedgehog - Genesis (USA).png
 Sound of Thunder, A (USA) (En,Fr,De,Es,It).png
 Space Channel 5 - Ulala's Cosmic Attack (USA).png
+Space Hexcite _ Maetel Legend EX.png
 Space Invaders (USA, Europe).png
 Speedball 2 - Brutal Deluxe (Europe) (En,Fr,De,Es,It).png
 Spider-Man (USA, Europe).png
@@ -1303,13 +1387,16 @@ Street Racing Syndicate (USA).png
 Strike Force Hydra (USA).png
 Stuart Little 2 (USA, Europe).png
 Stuntman (USA) (En,Fr,Es).png
+Sugar Sugar Rune - Heart Ga Ippai! Moegi Gakuen.png
 Suite Life of Zack & Cody, The - Tipton Caper (USA) (En,Fr).png
 Sum of All Fears, The (USA) (En,Fr,De,Es,It).png
+Summon Night - Craft Sword Monogatari - Hajimari no Ishi.gif
 Summon Night - Swordcraft Story (USA).png
 Summon Night - Swordcraft Story 2 (USA).png
 Super Army War (USA).png
 Super Bubble Pop (USA).png
 Super Bust-A-Move (USA) (En,Fr,Es).png
+Super Chinese 1, 2 Advance.gif
 Super Collapse! II (USA).png
 Super Dodge Ball Advance (USA).png
 Super Dropzone - Intergalactic Rescue Mission (USA).png
@@ -1322,21 +1409,40 @@ Super Mario Advance 3 - Yoshi's Island (USA).png
 Super Mario Advance 4 - Super Mario Bros. 3 (USA, Australia) (Rev 1).png
 Super Monkey Ball Jr. (USA).png
 Super Puzzle Fighter II Turbo (USA).png
+Super Puzzle Fighter II.gif
+Super Real Mahjong Dousoukai.png
 Super Robot Taisen - Original Generation (USA).png
 Super Robot Taisen - Original Generation 2 (USA).png
+Super Robot Taisen A.gif
+Super Robot Taisen D.gif
+Super Robot Taisen J.gif
+Super Robot Taisen R.gif
 Super Street Fighter II Turbo - Revival (USA).png
 Superman - Countdown to Apokolips (USA).png
 Superman Returns - Fortress of Solitude (USA, Europe) (En,Fr,De,Es,It).png
 Surf's Up (USA) (En,Fr,Es).png
+Sutakomi - Star Communicator.png
+Sweet Cookie Pie.png
 Sword of Mana (USA, Australia).png
+Sylvanian Families - Yousei no Stick to Fushigi no Ki - Marron-inu no Onnanoko.png
+Sylvanian Families 4 _ Meguru Kisetsu no Tapestry.png
+Sylvanian Families _ Fashion Designer ni Naritai!, Kurumi-risu no Onnanoko.png
 TMNT (USA) (En,Fr,Es).png
 TOCA World Touring Cars (Europe).png
 Tactics Ogre - The Knight of Lodis (USA).png
+Taiketsu! Ultra Hero.gif
 Tak - The Great Juju Challenge (USA, Europe).png
 Tak 2 - The Staff of Dreams (USA).png
 Tak and the Power of Juju (USA).png
 Tales of Phantasia (USA, Australia).png
+Tales of the World - Narikiri Dungeon 2.png
+Tales of the World - Narikiri Dungeon 3.png
+Tales of the World - Summoner's Lineage.png
+Tanbi Musou - Meine Liebe.png
 Tang Tang (USA).png
+Tantei Gakuen Q - Kyuukyoku Trick ni Idome!.gif
+Tantei Gakuen Q _ Meitantei wa Kimi da!.gif
+Tantei Jinguuji Saburou - Shiroi Kage no Shoujo.gif
 Tarzan - Return to the Jungle (USA, Europe).png
 Teen Titans (USA) (En,Fr).png
 Teen Titans 2 (USA) (En,Fr).png
@@ -1346,6 +1452,12 @@ Teenage Mutant Ninja Turtles Double Pack (USA) (En,Fr,De,Es,It).png
 Tekken Advance (USA).png
 Ten Pin Alley 2 (USA).png
 Tennis Masters Series 2003 (Europe) (En,Fr,De,Es,It,Pt).png
+Tennis no Ouji-Sama 2003 _ Passion Red.gif
+Tennis no Ouji-sama - Aim at the Victory!.gif
+Tennis no Ouji-sama 2003 _ Cool Blue.gif
+Tennis no Ouji-sama 2004 - Glorious Gold.png
+Tennis no Ouji-sama 2004 _ Stylish Silver.png
+Tennis no Ouji-sama _ Genius Boys Academy.gif
 Terminator 3 - Rise of the Machines (USA).png
 Tetris Worlds (USA).png
 Texas Hold 'em Poker (USA, Europe).png
@@ -1363,6 +1475,8 @@ Tiger Woods PGA Tour Golf (USA, Europe).png
 Tim Burton's The Nightmare Before Christmas - The Pumpkin King (USA, Europe) (En,Fr,De,Es,It).png
 Tiny Toon Adventures - Scary Dreams (USA).png
 Tiny Toon Adventures - Wacky Stackers (USA).png
+Tokimeki Yume Series 1 - Ohanaya-san ni Narou!.gif
+Tokyo Majin Gakuen - Fuju Houroku.png
 Tokyo Xtreme Racer Advance (USA).png
 Tom Clancy's Rainbow Six - Rogue Spear (USA) (En,Fr,De,Es,It).png
 Tom Clancy's Splinter Cell (USA) (En,Fr,Es).png
@@ -1370,6 +1484,7 @@ Tom Clancy's Splinter Cell - Pandora Tomorrow (USA) (En,Fr,Es).png
 Tom and Jerry - The Magic Ring (USA) (En,Fr,De,Es,It).png
 Tom and Jerry Tales (USA) (En,Fr,Es).png
 Tom and Jerry in Infurnal Escape (USA).png
+Tomato Adventure.gif
 Tonka - On the Job (USA).png
 Tony Hawk's American Sk8land (USA).png
 Tony Hawk's Downhill Jam (USA).png
@@ -1384,9 +1499,14 @@ Top Gear Rally (USA).png
 Top Gun - Combat Zones (USA) (En,Fr,De,Es,It).png
 Top Gun - Firestorm Advance (USA, Europe) (En,Fr,De,Es,It).png
 Top Spin 2 (USA) (En,Fr,De,Es,It).png
+Total Soccer 2002.png
+Total Soccer Manager.gif
 Totally Spies! (USA).png
 Totally Spies! 2 - Undercover (USA) (En,Fr).png
+Touhai Densetsu Akagi - Yami ni Mai Orita Tensai.gif
+Toukon Heat.png
 Tower SP, The (USA).png
+Toyrobo Force.png
 Treasure Planet (USA).png
 Trick Star (Europe) (En,Fr,De,Es,It).png
 Tringo (USA).png
@@ -1395,8 +1515,18 @@ Tron 2.0 - Killer App (USA).png
 Turbo Turtle Adventure (USA).png
 Turok Evolution (USA).png
 Tweety and the Magic Gems (USA).png
+Twin Series 1 - Mezase Debut! - Fashion Designer Monogatari + Kawaii Pet Game Gallery 2.gif
+Twin Series 2 - Oshare Princess 4 + Renai Uranai Daisakusen! + Renai Party Game - Sweet Heart.gif
+Twin Series 3 - Konchuu Monster - Ouja Ketteisen + Super Chinese Labyrinth.gif
+Twin Series 5 _ Mahou no Kuni no Cake-ya-san Monogatari + Wanwan Meitantei EX.gif
+Twin Series 6 - Wannyan Idol Gakuen + Koinu to Issho Special.gif
+Twin Series 7 - Twin Puzzle - Kisekae Wanko EX + Nyaa to Chuu no Rainbow Magic 2.gif
 Ty the Tasmanian Tiger 2 - Bush Rescue (USA, Europe) (En,Fr,De).png
 Ty the Tasmanian Tiger 3 - Night of the Quinkan (USA).png
+Uchuu Daisakusen Choco Vader - Uchuu kara no Shinryakusha.png
+Uchuu no Stellvia.png
+Ueki no Housoku _ Jingi Sakuretsu! Nouryokusha Battle.gif
+Ui-Ire - World Soccer Winning Eleven.png
 Ultimate Arcade Games (USA).png
 Ultimate Beach Soccer (USA).png
 Ultimate Brain Games (USA, Europe).png
@@ -1405,14 +1535,17 @@ Ultimate Muscle - The Kinnikuman Legacy - The Path of the Superhero (USA).png
 Ultimate Puzzle Games (USA).png
 Ultimate Spider-Man (USA).png
 Ultimate Winter Games (USA).png
+Ultra Keibitai - Monster Attack.png
 Unfabulous (USA).png
 Uno 52 (USA).png
 Uno Free Fall (USA).png
 Urban Yeti! (USA, Europe).png
 Urbz, The - Sims in the City (USA, Europe) (En,Fr,De,Es,It,Nl).png
+V-Master Cross.png
 V-Rally 3 (USA) (En,Fr,Es).png
 V.I.P. (Europe) (En,Fr,De,Es,It,Nl).png
 Van Helsing (USA).png
+Vattroller X.png
 VeggieTales - LarryBoy and the Bad Apple (USA).png
 Virtua Tennis (USA).png
 Virtual Kasparov (USA) (En,Fr,De,Es,It).png
@@ -1422,11 +1555,22 @@ WWE - Road to WrestleMania X8 (USA, Europe).png
 WWE - Survivor Series (USA, Europe).png
 WWF - Road to WrestleMania (USA, Europe).png
 Wade Hixton's Counter Punch (USA, Europe).png
+Wagamama Fairy Mirumo de Pon! - Nazo no Kagi to Shinjitsu no Tobira.gif
+Wagamama Fairy Mirumo de Pon! - Taisen Mahoudama.gif
+Wagamama Fairy Mirumo de Pon! - Yume no Kakera.gif
+Wagamama Fairy Mirumo de Pon! _ 8 Nin no Toki no Yousei.gif
+Wagamama Fairy Mirumo de Pon! _ Dokidoki Memorial Panic.gif
+Wagamama Fairy Mirumo de Pon! _ Ougon Maracas no Densetsu.gif
 Wakeboarding Unleashed featuring Shaun Murray (USA).png
+Wanko Mix Chiwanko World.png
+Wanko de Kururin! Wancle.gif
+Wannyan Doubutsu Byouin - Doubutsu no Oishasan Ikusei Game.gif
+Wanwan Meitantei.gif
 Wario Land 4 (USA, Europe).png
 WarioWare - Twisted! (USA).png
 WarioWare, Inc. - Mega Microgame$! (USA).png
 Whac-A-Mole (USA).png
+Whistle! - Dai-37-kai Tokyo-to Chuugakkou Sougou Taiiku Soccer Taikai.gif
 Who Wants to Be a Millionaire (Europe).png
 Who Wants to Be a Millionaire - 2nd Edition (Europe).png
 Who Wants to Be a Millionaire Junior (Europe).png
@@ -1439,10 +1583,13 @@ Wing Commander - Prophecy (USA).png
 Wings (USA).png
 Winnie the Pooh's Rumbly Tumbly Adventure & Rayman 3 (Europe) (En,Fr,De,Es,It,Nl+En,Fr,De,Es,It,Nl,Sv,No,Da,Fi).png
 Winnie the Pooh's Rumbly Tumbly Adventure (USA) (En,Fr,Es).png
+Winning Post for Game Boy Advance.png
 Winter Sports (Europe) (En,Fr,De,Es,It).png
+Wizardry Summoner.png
 Wolfenstein 3D (USA, Europe).png
 Woody Woodpecker in Crazy Castle 5 (USA).png
 Word Safari - The Friendship Totems (USA).png
+World Advance Soccer - Shouri e no Michi.png
 World Championship Poker (USA).png
 World Poker Tour (USA).png
 World Tennis Stars (USA).png
@@ -1455,6 +1602,7 @@ X2 - Wolverine's Revenge (USA, Europe).png
 XS Moto (USA).png
 Yggdra Union - We'll Never Fight Alone (USA).png
 Yoshi - Topsy-Turvy (USA).png
+Youkaidou.gif
 Yu Yu Hakusho - Ghostfiles - Spirit Detective (USA).png
 Yu Yu Hakusho - Ghostfiles - Tournament Tactics (USA, Europe).png
 Yu-Gi-Oh! - 7 Trials to Glory - World Championship Tournament 2005 (USA) (En,Ja,Fr,De,Es,It).png
@@ -1468,15 +1616,31 @@ Yu-Gi-Oh! - World Championship Tournament 2004 (USA) (En,Ja,Fr,De,Es,It).png
 Yu-Gi-Oh! - Worldwide Edition - Stairway to the Destined Duel (USA) (En,Ja,Fr,De,Es,It).png
 Yu-Gi-Oh! Double Pack (USA).png
 Yu-Gi-Oh! Double Pack 2 (USA) (En,Fr,De,Es,It).png
+Yu-Gi-Oh! Duel Monsters 6 Expert 2.gif
 Yu-Gi-Oh! GX - Duel Academy (USA).png
+Yumemi-chan no Naritai Series 3 - Watashi no Makesalon.png
+Yuujou no Victory Goal 4v4 Arashi _ Get the Goal!!.png
+Yuureiyashiki no Nijuuyojikan.gif
 Zapper (USA).png
 Zatchbell! - Electric Arena (USA).png
+Zen-Nippon Shounen Soccer Taikai 2 _ Mezase Nippon-ichi!.gif
+Zero One SP.png
+Zero One.png
+Zero-Tours.png
+Zettaizetsumei Dangerous Jiisan - Naki no 1-kai - Zettaifukujuu Violence Kouchou - Wagahai ga 1-.gif
+Zettaizetsumei Dangerous Jiisan - Shijou Saikyou no Dogeza.png
+Zettaizetsumei Dangerous Jiisan 3 - Hateshinaki Mamonogatari.gif
+Zettaizetsumei Dangerous Jiisan Tsuu - Ikari no Oshioki Blues.png
 Zidane Football Generation (Europe) (En,Fr,De,Es,It).png
+Zidane _ Football Generation 2002.png
 Zoey 101 (USA).png
 Zoids Legacy (USA).png
+Zoids Saga - Fuzors.png
+Zoids Saga.png
 Zone of the Enders - The Fist of Mars (USA).png
 ZooCube (USA).png
 Zooo (Europe) (En,Fr,De,Es,It).png
+Zooo - Action Puzzle Game.png
 asteroidsb.png
 bit Generations - Boundish.png
 bit Generations - Coloris.png
